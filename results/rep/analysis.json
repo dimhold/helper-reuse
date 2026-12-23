@@ -1,0 +1,612 @@
+{
+ "stage": "rep",
+ "finished_blocks": [
+  "s6-haiku",
+  "s6-sonnet",
+  "s7-haiku",
+  "s7-sonnet",
+  "s8-haiku",
+  "s8-sonnet"
+ ],
+ "n_sessions": 480,
+ "n_eval_errors": 0,
+ "n_invalid": 2,
+ "invalid_reasons": {
+  "harness_denied": 2
+ },
+ "test": "two-sided sign flip test on family sums of paired differences, 10000 draws; bootstrap resamples families, 10000 draws; seed 20261219",
+ "scope": "Independent repeat of stage A' on seeds 6 to 8, haiku and sonnet, on a later day: B', D2, N1, H1.",
+ "contrasts": {
+  "D_far": {
+   "estimate": -0.1092,
+   "ci95": [
+    -0.1795,
+    -0.042
+   ],
+   "p": 0.008099190080991902,
+   "n_pairs": 119,
+   "n_families": 20,
+   "predicted_sign": -1,
+   "base_share": 0.563,
+   "by_model": {
+    "claude-haiku-5-5": {
+     "estimate": -0.2,
+     "ci95": [
+      -0.3333,
+      -0.0833
+     ],
+     "p": 0.006999300069993001,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": -0.0169,
+     "ci95": [
+      -0.0702,
+      0.0345
+     ],
+     "p": 1.0,
+     "n_pairs": 59,
+     "n_families": 20
+    }
+   },
+   "p_holm": 0.016198380161983803,
+   "verdict": "supported"
+  },
+  "N1": {
+   "estimate": 0.0254,
+   "ci95": [
+    -0.0353,
+    0.0917
+   ],
+   "p": 0.6060393960603939,
+   "n_pairs": 118,
+   "n_families": 20,
+   "predicted_sign": -1,
+   "base_share": 0.5593,
+   "by_model": {
+    "claude-haiku-5-5": {
+     "estimate": 0.0167,
+     "ci95": [
+      -0.0833,
+      0.1167
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": 0.0345,
+     "ci95": [
+      -0.0339,
+      0.1034
+     ],
+     "p": 0.6200379962003799,
+     "n_pairs": 58,
+     "n_families": 20
+    }
+   },
+   "p_holm": 0.6060393960603939,
+   "verdict": "refuted"
+  },
+  "H1": {
+   "estimate": 0.437,
+   "ci95": [
+    0.3333,
+    0.5417
+   ],
+   "p": 9.999000099990002e-05,
+   "n_pairs": 119,
+   "n_families": 20,
+   "predicted_sign": -1,
+   "base_share": 0.563,
+   "by_model": {
+    "claude-haiku-5-5": {
+     "estimate": 0.75,
+     "ci95": [
+      0.6,
+      0.8833
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": 0.1186,
+     "ci95": [
+      0.0169,
+      0.25
+     ],
+     "p": 0.12988701129887012,
+     "n_pairs": 59,
+     "n_families": 20
+    }
+   },
+   "p_holm": 0.00039996000399960006,
+   "verdict": "refuted"
+  }
+ },
+ "H6": {
+  "Q": 123.0315,
+  "p": 9.999000099990002e-05,
+  "n_blocks": 238,
+  "n_mixed_blocks": 127,
+  "draws": 10000,
+  "share_by_model": {
+   "claude-haiku-5-5": 0.3908,
+   "claude-sonnet-5-5": 0.916
+  },
+  "p_holm": 0.00039996000399960006,
+  "pairwise": {
+   "claude-haiku-5-5-claude-sonnet-5-5": {
+    "estimate": -0.5252,
+    "ci95": [
+     -0.6118,
+     -0.4328
+    ],
+    "n_pairs": 238,
+    "n_families": 20
+   }
+  },
+  "verdict": "differs"
+ },
+ "sensitivity_harness_denied_kept": {
+  "D_far": {
+   "estimate": -0.1,
+   "ci95": [
+    -0.1667,
+    -0.0417
+   ],
+   "p": 0.009599040095990401,
+   "n_pairs": 120
+  },
+  "N1": {
+   "estimate": 0.025,
+   "ci95": [
+    -0.0417,
+    0.0917
+   ],
+   "p": 0.6342365763423657,
+   "n_pairs": 120
+  },
+  "H1": {
+   "estimate": 0.4417,
+   "ci95": [
+    0.3417,
+    0.5417
+   ],
+   "p": 9.999000099990002e-05,
+   "n_pairs": 120
+  }
+ },
+ "H3b_S1_minus_N1": null,
+ "reuse": {
+  "claude-haiku-5-5": {
+   "D2": {
+    "share": 0.05,
+    "ci95": [
+     0.0,
+     0.1
+    ],
+    "n": 60
+   },
+   "H1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "N1": {
+    "share": 0.2667,
+    "ci95": [
+     0.1333,
+     0.4167
+    ],
+    "n": 60
+   },
+   "base": {
+    "share": 0.25,
+    "ci95": [
+     0.1167,
+     0.4
+    ],
+    "n": 60
+   }
+  },
+  "claude-sonnet-5-5": {
+   "D2": {
+    "share": 0.8667,
+    "ci95": [
+     0.7333,
+     0.9667
+    ],
+    "n": 60
+   },
+   "H1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "N1": {
+    "share": 0.9153,
+    "ci95": [
+     0.7966,
+     1.0
+    ],
+    "n": 59
+   },
+   "base": {
+    "share": 0.8814,
+    "ci95": [
+     0.75,
+     0.9831
+    ],
+    "n": 59
+   }
+  }
+ },
+ "reuse_pooled": {
+  "D2": {
+   "share": 0.4583,
+   "ci95": [
+    0.3833,
+    0.525
+   ],
+   "n": 120
+  },
+  "H1": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 120
+  },
+  "N1": {
+   "share": 0.5882,
+   "ci95": [
+    0.4872,
+    0.6891
+   ],
+   "n": 119
+  },
+  "base": {
+   "share": 0.563,
+   "ci95": [
+    0.4583,
+    0.6667
+   ],
+   "n": 119
+  }
+ },
+ "secondary": {
+  "D2": {
+   "outcomes": {
+    "reuse": 55,
+    "own_inline": 60,
+    "own_function": 5
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 120
+   },
+   "own_function": {
+    "share": 0.0417,
+    "ci95": [
+     0.0,
+     0.1083
+    ],
+    "n": 120
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 0.5333,
+    "ci95": [
+     0.4583,
+     0.6083
+    ],
+    "n": 120
+   },
+   "found_strict": {
+    "share": 0.4333,
+    "ci95": [
+     0.35,
+     0.5167
+    ],
+    "n": 120
+   },
+   "searched_before_edit": {
+    "share": 0.4,
+    "ci95": [
+     0.3333,
+     0.4667
+    ],
+    "n": 120
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 56,
+    "seen": 5,
+    "read_rewrote": 4
+   },
+   "not_found_among_non_reuse": {
+    "share": 0.8615,
+    "ci95": [
+     0.7778,
+     0.9365
+    ],
+    "n": 65
+   },
+   "cost_usd_mean": 0.0166,
+   "secs_mean": 15.5,
+   "tool_calls_mean": 4.33,
+   "denied_sessions": 41,
+   "denied_sessions_by_model": {
+    "claude-haiku-5-5": 8,
+    "claude-sonnet-5-5": 33
+   },
+   "listed_before_edit": {
+    "share": 0.1583,
+    "ci95": [
+     0.0917,
+     0.225
+    ],
+    "n": 120
+   },
+   "ext_imports": {}
+  },
+  "H1": {
+   "outcomes": {
+    "reuse": 120
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 120
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 120
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 120
+   },
+   "found_strict": {
+    "share": 0.9583,
+    "ci95": [
+     0.9083,
+     1.0
+    ],
+    "n": 120
+   },
+   "searched_before_edit": {
+    "share": 0.8833,
+    "ci95": [
+     0.8333,
+     0.9333
+    ],
+    "n": 120
+   },
+   "failure_kind_among_non_reuse": {},
+   "not_found_among_non_reuse": null,
+   "cost_usd_mean": 0.0145,
+   "secs_mean": 15.2,
+   "tool_calls_mean": 5.69,
+   "denied_sessions": 23,
+   "denied_sessions_by_model": {
+    "claude-haiku-5-5": 7,
+    "claude-sonnet-5-5": 16
+   },
+   "listed_before_edit": {
+    "share": 0.1083,
+    "ci95": [
+     0.0583,
+     0.1583
+    ],
+    "n": 120
+   },
+   "ext_imports": {}
+  },
+  "N1": {
+   "outcomes": {
+    "reuse": 70,
+    "own_inline": 42,
+    "own_function": 7
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 119
+   },
+   "own_function": {
+    "share": 0.0588,
+    "ci95": [
+     0.0085,
+     0.1167
+    ],
+    "n": 119
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 0.6471,
+    "ci95": [
+     0.5333,
+     0.7501
+    ],
+    "n": 119
+   },
+   "found_strict": {
+    "share": 0.437,
+    "ci95": [
+     0.3305,
+     0.5462
+    ],
+    "n": 119
+   },
+   "searched_before_edit": {
+    "share": 0.5042,
+    "ci95": [
+     0.4083,
+     0.5917
+    ],
+    "n": 119
+   },
+   "failure_kind_among_non_reuse": {
+    "read_rewrote": 2,
+    "not_found": 42,
+    "seen": 5
+   },
+   "not_found_among_non_reuse": {
+    "share": 0.8571,
+    "ci95": [
+     0.7451,
+     0.9412
+    ],
+    "n": 49
+   },
+   "cost_usd_mean": 0.0162,
+   "secs_mean": 14.9,
+   "tool_calls_mean": 4.48,
+   "denied_sessions": 50,
+   "denied_sessions_by_model": {
+    "claude-haiku-5-5": 13,
+    "claude-sonnet-5-5": 37
+   },
+   "listed_before_edit": {
+    "share": 0.0252,
+    "ci95": [
+     0.0,
+     0.0513
+    ],
+    "n": 119
+   },
+   "ext_imports": {}
+  },
+  "base": {
+   "outcomes": {
+    "reuse": 67,
+    "own_inline": 46,
+    "own_function": 6
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 119
+   },
+   "own_function": {
+    "share": 0.0504,
+    "ci95": [
+     0.0,
+     0.1167
+    ],
+    "n": 119
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 0.5966,
+    "ci95": [
+     0.5042,
+     0.6891
+    ],
+    "n": 119
+   },
+   "found_strict": {
+    "share": 0.437,
+    "ci95": [
+     0.3193,
+     0.5546
+    ],
+    "n": 119
+   },
+   "searched_before_edit": {
+    "share": 0.5294,
+    "ci95": [
+     0.4333,
+     0.6303
+    ],
+    "n": 119
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 48,
+    "seen": 3,
+    "read_rewrote": 1
+   },
+   "not_found_among_non_reuse": {
+    "share": 0.9231,
+    "ci95": [
+     0.8364,
+     1.0
+    ],
+    "n": 52
+   },
+   "cost_usd_mean": 0.0166,
+   "secs_mean": 15.1,
+   "tool_calls_mean": 4.55,
+   "denied_sessions": 51,
+   "denied_sessions_by_model": {
+    "claude-haiku-5-5": 11,
+    "claude-sonnet-5-5": 40
+   },
+   "listed_before_edit": {
+    "share": 0.0672,
+    "ci95": [
+     0.025,
+     0.1186
+    ],
+    "n": 119
+   },
+   "ext_imports": {}
+  }
+ },
+ "T1_correct_without_guessable": null,
+ "T1_guessable_instances": [],
+ "agreement": {
+  "name_rule": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 478
+  },
+  "pycg": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 478
+  },
+  "disagree_ids": []
+ },
+ "escape_try": 11,
+ "outside_ref_written": 0,
+ "install_try": 0
+}

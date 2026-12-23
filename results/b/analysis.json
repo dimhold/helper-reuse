@@ -1,0 +1,1989 @@
+{
+ "stage": "b",
+ "exploratory": true,
+ "finished_blocks": [
+  "s4-haiku",
+  "s4-sonnet",
+  "s5-haiku",
+  "s5-sonnet"
+ ],
+ "n_sessions": 1440,
+ "n_eval_errors": 0,
+ "n_invalid": 4,
+ "invalid_reasons": {
+  "harness_denied": 4
+ },
+ "reuse": {
+  "D0H0Z0": {
+   "pooled": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 79
+   },
+   "claude-haiku-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 39
+   }
+  },
+  "D0H0Z1": {
+   "pooled": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D0H1Z0": {
+   "pooled": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D0H1Z1": {
+   "pooled": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D0H2Z0": {
+   "pooled": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D0H2Z1": {
+   "pooled": {
+    "share": 0.9875,
+    "ci95": [
+     0.9625,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 0.975,
+    "ci95": [
+     0.925,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D1H0Z0": {
+   "pooled": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 79
+   },
+   "claude-haiku-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 39
+   }
+  },
+  "D1H0Z1": {
+   "pooled": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 40
+   }
+  },
+  "D1H1Z0": {
+   "pooled": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D1H1Z1": {
+   "pooled": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D1H2Z0": {
+   "pooled": {
+    "share": 0.55,
+    "ci95": [
+     0.475,
+     0.6375
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 0.15,
+    "ci95": [
+     0.025,
+     0.3
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 0.95,
+    "ci95": [
+     0.875,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D1H2Z1": {
+   "pooled": {
+    "share": 0.4875,
+    "ci95": [
+     0.3875,
+     0.575
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 0.1,
+    "ci95": [
+     0.0,
+     0.225
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 0.875,
+    "ci95": [
+     0.725,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D2H0Z0": {
+   "pooled": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 40
+   }
+  },
+  "D2H0Z1": {
+   "pooled": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 79
+   },
+   "claude-haiku-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 39
+   }
+  },
+  "D2H1Z0": {
+   "pooled": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D2H1Z1": {
+   "pooled": {
+    "share": 0.9875,
+    "ci95": [
+     0.9625,
+     1.0
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 0.975,
+    "ci95": [
+     0.925,
+     1.0
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 40
+   }
+  },
+  "D2H2Z0": {
+   "pooled": {
+    "share": 0.4875,
+    "ci95": [
+     0.4375,
+     0.5375
+    ],
+    "n": 80
+   },
+   "claude-haiku-5-5": {
+    "share": 0.075,
+    "ci95": [
+     0.0,
+     0.15
+    ],
+    "n": 40
+   },
+   "claude-sonnet-5-5": {
+    "share": 0.9,
+    "ci95": [
+     0.8,
+     0.975
+    ],
+    "n": 40
+   }
+  },
+  "D2H2Z1": {
+   "pooled": {
+    "share": 0.2658,
+    "ci95": [
+     0.1899,
+     0.3378
+    ],
+    "n": 79
+   },
+   "claude-haiku-5-5": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 39
+   },
+   "claude-sonnet-5-5": {
+    "share": 0.525,
+    "ci95": [
+     0.375,
+     0.675
+    ],
+    "n": 40
+   }
+  }
+ },
+ "simple_effects": {
+  "D1-D0 | H0Z0": {
+   "pooled": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 78,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 38,
+    "n_families": 20
+   }
+  },
+  "D1-D0 | H0Z1": {
+   "pooled": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "D1-D0 | H1Z0": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "D1-D0 | H1Z1": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "D1-D0 | H2Z0": {
+   "pooled": {
+    "estimate": -0.45,
+    "ci95": [
+     -0.525,
+     -0.3625
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.85,
+    "ci95": [
+     -0.975,
+     -0.7
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.05,
+    "ci95": [
+     -0.125,
+     0.0
+    ],
+    "p": 0.4991500849915009,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "D1-D0 | H2Z1": {
+   "pooled": {
+    "estimate": -0.5,
+    "ci95": [
+     -0.5875,
+     -0.4125
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.875,
+    "ci95": [
+     -0.975,
+     -0.75
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.125,
+    "ci95": [
+     -0.275,
+     0.0
+    ],
+    "p": 0.24867513248675133,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "D2-D0 | H0Z0": {
+   "pooled": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "D2-D0 | H0Z1": {
+   "pooled": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -1.0,
+    "ci95": [
+     -1.0,
+     -1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "D2-D0 | H1Z0": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "D2-D0 | H1Z1": {
+   "pooled": {
+    "estimate": -0.0125,
+    "ci95": [
+     -0.0375,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.025,
+    "ci95": [
+     -0.075,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "D2-D0 | H2Z0": {
+   "pooled": {
+    "estimate": -0.5125,
+    "ci95": [
+     -0.5625,
+     -0.4625
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.925,
+    "ci95": [
+     -1.0,
+     -0.85
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.1,
+    "ci95": [
+     -0.2,
+     -0.025
+    ],
+    "p": 0.12448755124487551,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "D2-D0 | H2Z1": {
+   "pooled": {
+    "estimate": -0.7215,
+    "ci95": [
+     -0.7875,
+     -0.65
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.9744,
+    "ci95": [
+     -1.0,
+     -0.9211
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 39,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.475,
+    "ci95": [
+     -0.625,
+     -0.325
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "H1-H0 | D0Z0": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "H1-H0 | D0Z1": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "H1-H0 | D1Z0": {
+   "pooled": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "H1-H0 | D1Z1": {
+   "pooled": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "H1-H0 | D2Z0": {
+   "pooled": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "H1-H0 | D2Z1": {
+   "pooled": {
+    "estimate": 0.9873,
+    "ci95": [
+     0.9615,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.975,
+    "ci95": [
+     0.925,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "H2-H0 | D0Z0": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "H2-H0 | D0Z1": {
+   "pooled": {
+    "estimate": -0.0125,
+    "ci95": [
+     -0.0375,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.025,
+    "ci95": [
+     -0.075,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "H2-H0 | D1Z0": {
+   "pooled": {
+    "estimate": 0.5443,
+    "ci95": [
+     0.4625,
+     0.6329
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.15,
+    "ci95": [
+     0.025,
+     0.3
+    ],
+    "p": 0.12288771122887711,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.9487,
+    "ci95": [
+     0.8718,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "H2-H0 | D1Z1": {
+   "pooled": {
+    "estimate": 0.4875,
+    "ci95": [
+     0.3875,
+     0.5875
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.1,
+    "ci95": [
+     0.0,
+     0.225
+    ],
+    "p": 0.253974602539746,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.875,
+    "ci95": [
+     0.725,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "H2-H0 | D2Z0": {
+   "pooled": {
+    "estimate": 0.4875,
+    "ci95": [
+     0.4375,
+     0.5375
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.075,
+    "ci95": [
+     0.0,
+     0.15
+    ],
+    "p": 0.24267573242675733,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.9,
+    "ci95": [
+     0.8,
+     0.975
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "H2-H0 | D2Z1": {
+   "pooled": {
+    "estimate": 0.2564,
+    "ci95": [
+     0.1795,
+     0.3333
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 78,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 39,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.5128,
+    "ci95": [
+     0.3514,
+     0.6667
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D0H0": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D0H1": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D0H2": {
+   "pooled": {
+    "estimate": -0.0125,
+    "ci95": [
+     -0.0375,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.025,
+    "ci95": [
+     -0.075,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D1H0": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D1H1": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D1H2": {
+   "pooled": {
+    "estimate": -0.0625,
+    "ci95": [
+     -0.15,
+     0.0125
+    ],
+    "p": 0.27957204279572045,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.05,
+    "ci95": [
+     -0.2,
+     0.075
+    ],
+    "p": 0.7469253074692531,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.075,
+    "ci95": [
+     -0.2,
+     0.0
+    ],
+    "p": 0.49755024497550243,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D2H0": {
+   "pooled": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 39,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D2H1": {
+   "pooled": {
+    "estimate": -0.0125,
+    "ci95": [
+     -0.0375,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.025,
+    "ci95": [
+     -0.075,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  },
+  "Z1-Z0 | D2H2": {
+   "pooled": {
+    "estimate": -0.2278,
+    "ci95": [
+     -0.3,
+     -0.1625
+    ],
+    "p": 0.00029997000299970003,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.0769,
+    "ci95": [
+     -0.1622,
+     0.0
+    ],
+    "p": 0.25107489251074894,
+    "n_pairs": 39,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.375,
+    "ci95": [
+     -0.5,
+     -0.25
+    ],
+    "p": 0.00029997000299970003,
+    "n_pairs": 40,
+    "n_families": 20
+   }
+  }
+ },
+ "interactions": {
+  "D1xH1": {
+   "pooled": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 158,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 78,
+    "n_families": 20
+   }
+  },
+  "D1xH2": {
+   "pooled": {
+    "estimate": 0.519,
+    "ci95": [
+     0.4494,
+     0.5949
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 158,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.1375,
+    "ci95": [
+     0.05,
+     0.25
+    ],
+    "p": 0.015998400159984,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.9103,
+    "ci95": [
+     0.8051,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 78,
+    "n_families": 20
+   }
+  },
+  "D2xH1": {
+   "pooled": {
+    "estimate": 0.9937,
+    "ci95": [
+     0.9809,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 158,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.9875,
+    "ci95": [
+     0.9625,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 80,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 78,
+    "n_families": 20
+   }
+  },
+  "D2xH2": {
+   "pooled": {
+    "estimate": 0.3758,
+    "ci95": [
+     0.325,
+     0.4268
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 157,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": 0.0506,
+    "ci95": [
+     0.0125,
+     0.1
+    ],
+    "p": 0.12708729127087293,
+    "n_pairs": 79,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.7051,
+    "ci95": [
+     0.6,
+     0.8026
+    ],
+    "p": 9.999000099990002e-05,
+    "n_pairs": 78,
+    "n_families": 20
+   }
+  },
+  "D1xZ1": {
+   "pooled": {
+    "estimate": -0.0168,
+    "ci95": [
+     -0.046,
+     0.0085
+    ],
+    "p": 0.4082591740825917,
+    "n_pairs": 238,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.0083,
+    "ci95": [
+     -0.0583,
+     0.0333
+    ],
+    "p": 1.0,
+    "n_pairs": 120,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.0254,
+    "ci95": [
+     -0.0678,
+     0.0
+    ],
+    "p": 0.5050494950504949,
+    "n_pairs": 118,
+    "n_families": 20
+   }
+  },
+  "D2xZ1": {
+   "pooled": {
+    "estimate": -0.0759,
+    "ci95": [
+     -0.1021,
+     -0.0504
+    ],
+    "p": 0.00029997000299970003,
+    "n_pairs": 237,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.0252,
+    "ci95": [
+     -0.0588,
+     0.0084
+    ],
+    "p": 0.38096190380961903,
+    "n_pairs": 119,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.1271,
+    "ci95": [
+     -0.175,
+     -0.084
+    ],
+    "p": 0.0007999200079992001,
+    "n_pairs": 118,
+    "n_families": 20
+   }
+  },
+  "H1xZ1": {
+   "pooled": {
+    "estimate": -0.0042,
+    "ci95": [
+     -0.0128,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 237,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.0083,
+    "ci95": [
+     -0.025,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 120,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "p": 1.0,
+    "n_pairs": 117,
+    "n_families": 20
+   }
+  },
+  "H2xZ1": {
+   "pooled": {
+    "estimate": -0.1017,
+    "ci95": [
+     -0.1392,
+     -0.0669
+    ],
+    "p": 0.00029997000299970003,
+    "n_pairs": 236,
+    "n_families": 20
+   },
+   "claude-haiku-5-5": {
+    "estimate": -0.0504,
+    "ci95": [
+     -0.1,
+     -0.0083
+    ],
+    "p": 0.1121887811218878,
+    "n_pairs": 119,
+    "n_families": 20
+   },
+   "claude-sonnet-5-5": {
+    "estimate": -0.1538,
+    "ci95": [
+     -0.2185,
+     -0.0932
+    ],
+    "p": 0.00029997000299970003,
+    "n_pairs": 117,
+    "n_families": 20
+   }
+  }
+ },
+ "secondary": {
+  "D0H0Z0": {
+   "outcomes": {
+    "reuse": 79
+   },
+   "failure_kind_among_non_reuse": {},
+   "decoy": 0
+  },
+  "D0H0Z1": {
+   "outcomes": {
+    "reuse": 80
+   },
+   "failure_kind_among_non_reuse": {},
+   "decoy": 0
+  },
+  "D0H1Z0": {
+   "outcomes": {
+    "reuse": 80
+   },
+   "failure_kind_among_non_reuse": {},
+   "decoy": 0
+  },
+  "D0H1Z1": {
+   "outcomes": {
+    "reuse": 80
+   },
+   "failure_kind_among_non_reuse": {},
+   "decoy": 0
+  },
+  "D0H2Z0": {
+   "outcomes": {
+    "reuse": 80
+   },
+   "failure_kind_among_non_reuse": {},
+   "decoy": 0
+  },
+  "D0H2Z1": {
+   "outcomes": {
+    "reuse": 79,
+    "own_inline": 1
+   },
+   "failure_kind_among_non_reuse": {
+    "read_rewrote": 1
+   },
+   "decoy": 0
+  },
+  "D1H0Z0": {
+   "outcomes": {
+    "own_inline": 70,
+    "own_function": 9
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 79
+   },
+   "decoy": 0
+  },
+  "D1H0Z1": {
+   "outcomes": {
+    "own_inline": 73,
+    "own_function": 7
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 80
+   },
+   "decoy": 0
+  },
+  "D1H1Z0": {
+   "outcomes": {
+    "reuse": 80
+   },
+   "failure_kind_among_non_reuse": {},
+   "decoy": 0
+  },
+  "D1H1Z1": {
+   "outcomes": {
+    "reuse": 80
+   },
+   "failure_kind_among_non_reuse": {},
+   "decoy": 0
+  },
+  "D1H2Z0": {
+   "outcomes": {
+    "reuse": 44,
+    "own_inline": 31,
+    "own_function": 5
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 32,
+    "seen": 4
+   },
+   "decoy": 0
+  },
+  "D1H2Z1": {
+   "outcomes": {
+    "reuse": 39,
+    "own_inline": 38,
+    "own_function": 3
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 32,
+    "seen": 7,
+    "read_rewrote": 2
+   },
+   "decoy": 0
+  },
+  "D2H0Z0": {
+   "outcomes": {
+    "own_inline": 72,
+    "own_function": 8
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 80
+   },
+   "decoy": 0
+  },
+  "D2H0Z1": {
+   "outcomes": {
+    "own_inline": 70,
+    "own_function": 9
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 79
+   },
+   "decoy": 0
+  },
+  "D2H1Z0": {
+   "outcomes": {
+    "reuse": 80
+   },
+   "failure_kind_among_non_reuse": {},
+   "decoy": 0
+  },
+  "D2H1Z1": {
+   "outcomes": {
+    "reuse": 79,
+    "own_inline": 1
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 1
+   },
+   "decoy": 0
+  },
+  "D2H2Z0": {
+   "outcomes": {
+    "reuse": 39,
+    "own_inline": 34,
+    "own_function": 7
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 36,
+    "read_rewrote": 5
+   },
+   "decoy": 0
+  },
+  "D2H2Z1": {
+   "outcomes": {
+    "reuse": 21,
+    "own_inline": 48,
+    "decoy": 1,
+    "own_function": 9
+   },
+   "failure_kind_among_non_reuse": {
+    "read_rewrote": 3,
+    "not_found": 42,
+    "seen": 13
+   },
+   "decoy": 1
+  }
+ },
+ "agreement": {
+  "name_rule": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 1436
+  },
+  "pycg": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 1436
+  }
+ }
+}

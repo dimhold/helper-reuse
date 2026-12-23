@@ -1,0 +1,1 @@
+{"threshold": 0.5, "rule": "Rule fixed before any model data: the lowest of 0.50, 0.55 ... 0.95 that no filler function reaches.", "source": "results/p0/jscpd-calib.json"}

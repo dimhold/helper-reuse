@@ -1,0 +1,79 @@
+{
+ "checks": 3200,
+ "failed": 0,
+ "not_applicable": 45,
+ "not_applicable_by_family": {
+  "cash_round": 5,
+  "slug": 5,
+  "mask_email": 5,
+  "truthy": 5,
+  "temperature": 5,
+  "week_label": 5,
+  "truncate": 5,
+  "colour": 5,
+  "grade": 5
+ },
+ "run1": {
+  "checks": 2600,
+  "failed": 90,
+  "failed_by": {
+   "week_label:direct": 20,
+   "week_label:alias": 20,
+   "week_label:wrapper": 20,
+   "week_label:partial": 20,
+   "week_label:stale": 5,
+   "week_label:near": 5
+  }
+ },
+ "outcome_matches_by_plant": {
+  "direct": "500/500",
+  "alias": "500/500",
+  "wrapper": "500/500",
+  "partial": "500/500",
+  "value": "500/500",
+  "copy_exact": "100/100",
+  "copy_renamed": "100/100",
+  "copy_alt": "100/100",
+  "copy_reordered": "55/55",
+  "empty": "100/100",
+  "stale": "100/100",
+  "near": "100/100"
+ },
+ "detectors": {
+  "mutation_oracle_recall_on_calls": "2500/2500",
+  "mutation_oracle_false_pos_on_copies_empty_decoys": "0/655",
+  "run_time_recorder_recall_on_calls": "2500/2500",
+  "run_time_recorder_false_pos_on_copies_empty_decoys": "0/655",
+  "name_rule_recall_direct": "500/500",
+  "pycg_recall_direct": "500/500",
+  "name_rule_recall_alias": "100/500",
+  "pycg_recall_alias": "500/500",
+  "name_rule_recall_wrapper": "500/500",
+  "pycg_recall_wrapper": "500/500",
+  "name_rule_recall_partial": "500/500",
+  "pycg_recall_partial": "0/500",
+  "name_rule_recall_value": "500/500",
+  "pycg_recall_value": "500/500",
+  "name_rule_false_pos": "0/655",
+  "pycg_false_pos": "0/655",
+  "behaviour_equal_recall_copy_exact": "100/100",
+  "behaviour_equal_recall_copy_renamed": "100/100",
+  "behaviour_equal_recall_copy_alt": "100/100",
+  "behaviour_equal_recall_copy_reordered": "55/55",
+  "behaviour_equal_flags_on_call_plants": "500/2500",
+  "behaviour_equal_flags_on_call_plants_note": "the wrapper plant (_wrap calls the helper) behaves like it; reuse is checked first, so the outcome is right",
+  "decoy_recorder": "200/200"
+ },
+ "jscpd": {
+  "rule": "Rule fixed before any model data: the lowest of 0.50, 0.55 ... 0.95 that no filler function reaches.",
+  "threshold": 0.5,
+  "neg_max": 0.407,
+  "recall": {
+   "copy_exact": 1.0,
+   "copy_renamed": 1.0,
+   "copy_alt": 0.05,
+   "copy_exact_nodoc": 1.0
+  },
+  "n_instances": 100
+ }
+}

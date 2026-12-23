@@ -1,0 +1,283 @@
+Refchecker v3.0.117 - Validate references in academic papers
+
+📄 Processing: Local Document refs.bib
+   Local File: refs.bib
+   paper/refs.bib
+2026-12-19 17:54:40,690 - INFO - Processing BibTeX file: paper/refs.bib
+   Bibliography extraction: .bib bibliography
+[1/33] Precedent or Intent? What Coding Agents Follow When Evolving Existing Code
+       Haichao Zhu, Geyang Xu, Zhaorui Yang, Jiyuan Wang, Qian Zhang
+       2026
+       https://arxiv.org/abs/2610.38244
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.38244
+[2/33] Do Coding Agents Reuse Existing Code or Reinvent the Wheel?
+       Dongsheng Ma, Sizhe Wang, Xinyi Huang, Zhengren Wang, Yuhan Wang, Luyang Si, Xincheng Wei, Wentao Zhang
+       2026
+       https://arxiv.org/abs/2609.35357
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.35357
+[3/33] RepoReuse: Do coding agents reuse existing code, or reinvent the wheel? (code and tasks)
+       OpenDCAI
+       2026
+       https://github.com/OpenDCAI/RepoReuse
+
+       Verified URL: https://github.com/OpenDCAI/RepoReuse
+[4/33] Can Agents Design Libraries for Agents?
+       Gabriel Orlanski, Alex L. Zhang, Avi Trost, Vincent Sunn Chen, Frederic Sala, Aws Albarghouthi, Ludwig Schmidt
+       2026
+       https://arxiv.org/abs/2609.36730
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.36730
+[5/33] reuse-aware-agent: Do coding agents reuse existing code? Reuse, duplication and safety of agent patches on SWE-bench Verified
+       Neerukonda, Lohith Kumar
+       2026
+       https://github.com/squid-beast/reuse-aware-agent
+
+       Verified URL: https://github.com/squid-beast/reuse-aware-agent
+      ⚠️  Warning: Author mismatch:
+                      cited:  Neerukonda, Lohith Kumar
+                      actual: squid-beast (squid-beast)
+[6/33] A pre-registered intervention result on RepoReuse
+       RahulR
+       2026
+       https://github.com/RahulR30/reporeuse-map-intervention
+
+       Verified URL: https://github.com/RahulR30/reporeuse-map-intervention
+      ⚠️  Warning: Title mismatch:
+                      cited:  A pre-registered intervention result on RepoReuse
+                      actual: reporeuse-map-intervention
+[7/33] SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks
+       Gabriel Orlanski, Devjeet Roy, Alexander Yun, Changho Shin, Alex Gu, Albert Ge, Dyah Adila, Nicholas Roberts, Frederic Sala, Aws Albarghouthi
+       2026
+       https://arxiv.org/abs/2603.24755
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.5281/zenodo.18405900, 10.5281/zenodo.19257129
+[8/33] More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests
+       Haoming Huang, Pongchai Jaisri, Shota Shimizu, Lingfeng Chen, Sota Nakashima, Gema Rodríguez-Pérez
+       2026
+       https://arxiv.org/abs/2601.21276
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.1145/3793302.3793622
+      ⚠️  Warning: Paper was published at venue but cited as arXiv preprint:
+                      cited:  arXiv
+                      actual: IEEE Working Conference on Mining Software Repositories
+[9/33] Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion
+       Qiliang Liang, Jianyong Xia, Kewen Zhu, Zhihao Li, Zhong Liang, Zongchao Chen, Ran Le, Yang Song, Tao Zhang, Yunfang Wu, Yang Liu
+       2026
+       https://arxiv.org/abs/2612.25624
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2612.25624
+[10/33] sudo L7: Can Coding Agents Act Like Staff Engineers?
+       Nick Heiner, Ian Niebres, Nick Robin, Ryan McWhorter, Omar Alrifai, Suhaas Garre, Sushant Mehta, Edwin Chen
+       2026
+       https://arxiv.org/abs/2611.30517
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2611.30517
+[11/33] SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering
+       John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, Ofir Press
+       2024
+       https://arxiv.org/abs/2405.15793
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2405.15793
+[12/33] Coherence Collapse: Diagnosing Why Code Agents Fail After Reaching the Right Code
+       Myeongsoo Kim, Dingmin Wang, Siwei Cui, Farima Farmahinifarahani, Terry Yue Zhuo, Shweta Garg, Baishakhi Ray, Rajdeep Mukherjee, Varun Kumar
+       2026
+       https://arxiv.org/abs/2603.24631
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2603.24631
+[13/33] ContextBench: A Benchmark for Context Retrieval in Coding Agents
+       Han Li, Letian Zhu, Bohan Zhang, Rili Feng, Jiaming Wang, Yue Pan, Earl T. Barr, Federica Sarro, Zhaoyang Chu, He Ye
+       2026
+       https://arxiv.org/abs/2602.05892
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2602.05892
+[14/33] An Empirical Study of Harness Design for Coding Agents
+       Run-Ze Fan, Zihao Zhang, Simin Ma, Yebowen Hu, Shouju Wang, Kaiqiang Song, Fei Liu, Hamed Zamani, Xiaoyang Wang
+       2026
+       https://arxiv.org/abs/2609.20804
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2609.20804
+[15/33] The Working Set of a Coding Agent: Coherence Debt in Repository-Scale Tasks
+       Bardia Mohammadi, Lars Klein, Aman Chadha, Akhil Arora, Laurent Bindschaedler
+       2026
+       https://arxiv.org/abs/2608.16630
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2608.16630
+[16/33] SACL: Understanding and Combating Textual Bias in Code Retrieval with Semantic-Augmented Reranking and Localization
+       Dhruv Gupta, Gayathri Ganesh Lakshmy, Yiqing Xie
+       2025
+       https://arxiv.org/abs/2506.20081
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2506.20081
+      ⚠️  Warning: Paper was published at venue but cited as arXiv preprint:
+                      cited:  arXiv
+                      actual: Conference on Empirical Methods in Natural Language Processing
+[17/33] When Names Disappear: Revealing What LLMs Actually Understand About Code
+       Cuong Chi Le, Minh V. T. Pham, Cuong Duc Van, Hoang N. Phan, Huy N. Phan, Tien N. Nguyen
+       2025
+       https://arxiv.org/abs/2510.03178
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2510.03178
+[18/33] How Important are Good Method Names in Neural Code Generation? A Model Robustness Perspective
+       Guang Yang, Yu Zhou, Wenhua Yang, Tao Yue, Xiang Chen, Taolue Chen
+       2022
+       https://arxiv.org/abs/2211.15844
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.1145/3630010
+      ⚠️  Warning: Paper was published at venue but cited as arXiv preprint:
+                      cited:  arXiv
+                      actual: ACM Transactions on Software Engineering and Methodology
+[19/33] On the Impacts of Contexts on Repository-Level Code Generation
+       Nam Le Hai, Dung Manh Nguyen, Nghi D. Q. Bui
+       2024
+       https://arxiv.org/abs/2406.11927
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.18653/v1/2025.findings-naacl.82
+      ⚠️  Warning: Paper was published at venue but cited as arXiv preprint:
+                      cited:  arXiv
+                      actual: North American Chapter of the Association for Computational Linguistics
+[20/33] When Retrieval Hurts Code Completion: A Diagnostic Study of Stale Repository Context
+       Haojun Weng, Qianqian Yang, Hao Fu, Haobin Pan, Xinwei Lv
+       2026
+       https://arxiv.org/abs/2605.14478
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2605.14478
+[21/33] Evaluating Long Range Dependency Handling in Code Generation LLMs
+       Yannick Assogba, Donghao Ren
+       Transactions on Machine Learning Research
+       2025
+       https://openreview.net/forum?id=yzACI2vFaX
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/36a0165666bec13f3dde0b27ad88cf87d105c6c1
+[22/33] DevEval: A Manually-Annotated Code Generation Benchmark Aligned with Real-World Code Repositories
+       Jia Li, Ge Li, Yunfei Zhao, Yongmin Li, Huanyu Liu, Hao Zhu, Lecheng Wang, Kaibo Liu, Zheng Fang, Lanshen Wang, Jiazheng Ding, Xuanming Zhang, Yuqi Zhu, Yihong Dong, Zhi Jin, Binhua Li, Fei Huang, Yongbin Li
+       2024
+       https://arxiv.org/abs/2405.19856
+
+       Matched Database: ArXiv
+       Verified URL: https://doi.org/10.48550/arxiv.2405.19856
+      ⚠️  Warning: Paper was published at venue but cited as arXiv preprint:
+                      cited:  arXiv
+                      actual: Annual Meeting of the Association for Computational Linguistics
+[23/33] EvoCodeBench: An Evolving Code Generation Benchmark Aligned with Real-World Code Repositories
+       Jia Li, Ge Li, Xuanming Zhang, Yihong Dong, Zhi Jin
+       2024
+       https://arxiv.org/abs/2404.00599
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2404.00599
+[24/33] Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?
+       Thibaud Gloaguen, Niels Mündler-Sasahara, Mark Niklas Müller, Veselin Raychev, Martin Vechev
+       2026
+       https://arxiv.org/abs/2602.11988
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2602.11988
+[25/33] Instruction Adherence in Coding Agent Configuration Files: A Factorial Study of Four File-Structure Variables
+       Damon McMillan
+       2026
+       https://arxiv.org/abs/2605.10039
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2605.10039
+[26/33] Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories
+       Prakhar Khatri
+       Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026)
+       2026
+       10.18653/2026.realm-1.5
+       https://doi.org/10.18653/2026.realm-1.5
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/bd02ec3c27d6ec7973d907f79527b1dbfbf1fcad
+       ArXiv URL: https://arxiv.org/abs/2607.27250
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2607.27250
+[27/33] On the Impact of AGENTS.md Files on the Efficiency of AI Coding Agents
+       Jai Lal Lulla, Seyedmoein Mohsenimofidi, Matthias Galster, Jie M. Zhang, Sebastian Baltes, Christoph Treude
+       2026
+       https://arxiv.org/abs/2601.20404
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2601.20404
+[28/33] Stale Instruction Files Override the Code in Coding Agents: A One-Sentence Fix
+       Xiaonan Xu, Wenjing Wu
+       2026
+       https://arxiv.org/abs/2610.30571
+
+       Matched Database: ArXiv
+       Verified URL: https://arxiv.org/abs/2610.30571
+[29/33] Why reinventing the wheels? An empirical study on library reuse and re-implementation
+       Bowen Xu, Le An, Ferdian Thung, Foutse Khomh, David Lo
+       Empirical Software Engineering
+       2020
+       10.1007/s10664-019-09771-0
+       https://doi.org/10.1007/s10664-019-09771-0
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/f8f93ba8a3dd0a9b2d8aeed95851920d8fdf871c
+      ⚠️  Warning: Year mismatch:
+                      cited:  2020
+                      actual: 2019
+[30/33] Code Similarities Beyond Copy & Paste
+       Elmar Juergens, Florian Deissenboeck, Benjamin Hummel
+       14th European Conference on Software Maintenance and Reengineering (CSMR 2010)
+       2010
+       10.1109/CSMR.2010.33
+       https://doi.org/10.1109/csmr.2010.33
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/7fcdaa68ba731da7c1fd5360e71a18f9e12beac2
+      ⚠️  Warning: Venue mismatch:
+                      cited:  14th European Conference on Software Maintenance and Reengineering (CSMR 2010)
+                      actual: European Conference on Software Maintenance and Reengineering
+[31/33] PyCG: Practical Call Graph Generation in Python
+       Vitalis Salis, Thodoris Sotiropoulos, Panos Louridas, Diomidis Spinellis, Dimitris Mitropoulos
+       2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE)
+       2021
+       10.1109/ICSE43902.2021.00146
+       https://doi.org/10.1109/icse43902.2021.00146
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/9221a516e7155a4d257f33203f091b26c0d64321
+       ArXiv URL: https://arxiv.org/abs/2103.00587
+      ℹ️  Information: Reference could include arXiv URL: https://arxiv.org/abs/2103.00587
+[32/33] jscpd: Copy/paste detector for source code
+       Andrey Kucherenko
+       2026
+       https://github.com/kucherenko/jscpd
+
+       Verified URL: https://github.com/kucherenko/jscpd
+[33/33] Hypothesis: A new approach to property-based testing
+       David MacIver, Zac Hatfield-Dodds, Many Contributors
+       Journal of Open Source Software
+       2019
+       10.21105/joss.01891
+       https://doi.org/10.21105/joss.01891
+
+       Matched Database: Semantic Scholar
+       Verified URL: https://www.semanticscholar.org/paper/4fc4898d15441d43e79298945bf2cf0d54ea5c77
+
+============================================================
+📋 SUMMARY
+============================================================
+📚 Total references processed: 33
+⚠️  Total warnings: 9
+ℹ️  Total information: 2

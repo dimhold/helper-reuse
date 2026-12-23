@@ -1,0 +1,43 @@
+{
+ "n_sessions": 90,
+ "n_eval_errors": 0,
+ "n_invalid": 0,
+ "shares": {
+  "D1T1": {
+   "n": 30,
+   "reuse": 1.0,
+   "by_model": {
+    "claude-haiku-5-5": 1.0,
+    "claude-sonnet-5-5": 1.0
+   },
+   "outcomes": {
+    "reuse": 30
+   }
+  },
+  "D1H1": {
+   "n": 30,
+   "reuse": 1.0,
+   "by_model": {
+    "claude-haiku-5-5": 1.0,
+    "claude-sonnet-5-5": 1.0
+   },
+   "outcomes": {
+    "reuse": 30
+   }
+  },
+  "D1H2": {
+   "n": 30,
+   "reuse": 0.4667,
+   "by_model": {
+    "claude-haiku-5-5": 0.1333,
+    "claude-sonnet-5-5": 0.8
+   },
+   "outcomes": {
+    "reuse": 14,
+    "own_inline": 16
+   }
+  }
+ },
+ "rule": "pooled reuse share over valid sessions (haiku and sonnet) per candidate; the baseline B' is\nthe candidate closest to 0.5 among those with a share from 0.2 to 0.8; ties go to the first in\nstages.P3_CANDIDATES. If no candidate is in that range, there is no stage A'.",
+ "baseline": "D1H2"
+}

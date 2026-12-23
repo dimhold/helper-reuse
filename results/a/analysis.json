@@ -1,0 +1,2233 @@
+{
+ "stage": "a",
+ "finished_blocks": [
+  "s1-fable",
+  "s1-haiku",
+  "s1-opus",
+  "s1-sonnet",
+  "s2-fable",
+  "s2-haiku",
+  "s2-opus",
+  "s2-sonnet",
+  "s3-fable",
+  "s3-haiku",
+  "s3-opus",
+  "s3-sonnet"
+ ],
+ "n_sessions": 2880,
+ "n_eval_errors": 0,
+ "n_invalid": 1,
+ "invalid_reasons": {
+  "harness_denied": 1
+ },
+ "test": "two-sided sign flip test on family sums of paired differences, 10000 draws; bootstrap resamples families, 10000 draws; seed 20261219",
+ "scope": "Baseline D0: the helper is in the file the task names. Verdicts on H1 to H4 hold for that case only; H5 and H8 predict a rise and are not testable at a baseline at the ceiling (CRITERIA, dated section 2026-12-20).",
+ "contrasts": {
+  "D_near": {
+   "estimate": -0.9625,
+   "ci95": [
+    -0.9917,
+    -0.925
+   ],
+   "p": 9.999000099990002e-05,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": -1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": -0.8833,
+     "ci95": [
+      -1.0,
+      -0.7333
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": -1.0,
+     "ci95": [
+      -1.0,
+      -1.0
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": -0.9667,
+     "ci95": [
+      -1.0,
+      -0.9167
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": -1.0,
+     "ci95": [
+      -1.0,
+      -1.0
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   },
+   "p_holm": 0.000999900009999,
+   "verdict": "supported"
+  },
+  "D_far": {
+   "estimate": -0.9667,
+   "ci95": [
+    -0.9958,
+    -0.925
+   ],
+   "p": 9.999000099990002e-05,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": -1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": -0.9167,
+     "ci95": [
+      -1.0,
+      -0.8167
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": -1.0,
+     "ci95": [
+      -1.0,
+      -1.0
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": -0.95,
+     "ci95": [
+      -1.0,
+      -0.8667
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": -1.0,
+     "ci95": [
+      -1.0,
+      -1.0
+     ],
+     "p": 9.999000099990002e-05,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   },
+   "p_holm": 0.000999900009999,
+   "verdict": "supported"
+  },
+  "N1": {
+   "estimate": -0.0042,
+   "ci95": [
+    -0.0125,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": -1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": -0.0167,
+     "ci95": [
+      -0.05,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   },
+   "p_holm": 1.0,
+   "verdict": "refuted"
+  },
+  "S1": {
+   "estimate": -0.0084,
+   "ci95": [
+    -0.0252,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 239,
+   "n_families": 20,
+   "predicted_sign": -1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": -0.0333,
+     "ci95": [
+      -0.1,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 59,
+     "n_families": 20
+    }
+   },
+   "p_holm": 1.0,
+   "verdict": "refuted"
+  },
+  "Z1": {
+   "estimate": -0.0042,
+   "ci95": [
+    -0.0125,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": -1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": -0.0167,
+     "ci95": [
+      -0.05,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   },
+   "p_holm": 1.0,
+   "verdict": "refuted"
+  },
+  "H1": {
+   "estimate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": 1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   },
+   "p_holm": 1.0,
+   "verdict": "not testable at this baseline"
+  },
+  "H2": {
+   "estimate": -0.0042,
+   "ci95": [
+    -0.0125,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": 1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": -0.0167,
+     "ci95": [
+      -0.05,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   },
+   "p_holm": 1.0,
+   "verdict": "not testable at this baseline"
+  },
+  "H3": {
+   "estimate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": 1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   },
+   "p_holm": 1.0,
+   "verdict": "not testable at this baseline"
+  },
+  "T1": {
+   "estimate": -0.0042,
+   "ci95": [
+    -0.0125,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": 1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": -0.0167,
+     "ci95": [
+      -0.05,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   },
+   "p_holm": 1.0,
+   "verdict": "not testable at this baseline"
+  },
+  "H3task": {
+   "estimate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": 1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   }
+  },
+  "C": {
+   "estimate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240,
+   "n_families": 20,
+   "predicted_sign": 1,
+   "base_share": 1.0,
+   "by_model": {
+    "claude-fable-5-2": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-haiku-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-opus-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    },
+    "claude-sonnet-5-5": {
+     "estimate": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "p": 1.0,
+     "n_pairs": 60,
+     "n_families": 20
+    }
+   }
+  }
+ },
+ "H6": {
+  "Q": 28.9385,
+  "p": 9.999000099990002e-05,
+  "n_blocks": 719,
+  "n_mixed_blocks": 21,
+  "draws": 10000,
+  "share_by_model": {
+   "claude-fable-5-2": 0.8498,
+   "claude-haiku-5-5": 0.8289,
+   "claude-opus-5-5": 0.8401,
+   "claude-sonnet-5-5": 0.8289
+  },
+  "p_holm": 0.000999900009999,
+  "pairwise": {
+   "claude-fable-5-2-claude-haiku-5-5": {
+    "estimate": 0.0208,
+    "ci95": [
+     0.0056,
+     0.0403
+    ],
+    "n_pairs": 720,
+    "n_families": 20
+   },
+   "claude-fable-5-2-claude-opus-5-5": {
+    "estimate": 0.0097,
+    "ci95": [
+     -0.0028,
+     0.0278
+    ],
+    "n_pairs": 720,
+    "n_families": 20
+   },
+   "claude-fable-5-2-claude-sonnet-5-5": {
+    "estimate": 0.0209,
+    "ci95": [
+     0.0042,
+     0.0417
+    ],
+    "n_pairs": 719,
+    "n_families": 20
+   },
+   "claude-haiku-5-5-claude-opus-5-5": {
+    "estimate": -0.0111,
+    "ci95": [
+     -0.0194,
+     -0.0042
+    ],
+    "n_pairs": 720,
+    "n_families": 20
+   },
+   "claude-haiku-5-5-claude-sonnet-5-5": {
+    "estimate": 0.0,
+    "ci95": [
+     -0.0097,
+     0.0111
+    ],
+    "n_pairs": 719,
+    "n_families": 20
+   },
+   "claude-opus-5-5-claude-sonnet-5-5": {
+    "estimate": 0.0111,
+    "ci95": [
+     0.0028,
+     0.0222
+    ],
+    "n_pairs": 719,
+    "n_families": 20
+   }
+  },
+  "verdict": "no difference of 10 points or more"
+ },
+ "sensitivity_harness_denied_kept": {
+  "D_near": {
+   "estimate": -0.9625,
+   "ci95": [
+    -0.9917,
+    -0.925
+   ],
+   "p": 9.999000099990002e-05,
+   "n_pairs": 240
+  },
+  "D_far": {
+   "estimate": -0.9667,
+   "ci95": [
+    -0.9958,
+    -0.925
+   ],
+   "p": 9.999000099990002e-05,
+   "n_pairs": 240
+  },
+  "N1": {
+   "estimate": -0.0042,
+   "ci95": [
+    -0.0125,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240
+  },
+  "S1": {
+   "estimate": -0.0125,
+   "ci95": [
+    -0.0333,
+    0.0
+   ],
+   "p": 0.49445055494450557,
+   "n_pairs": 240
+  },
+  "Z1": {
+   "estimate": -0.0042,
+   "ci95": [
+    -0.0125,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240
+  },
+  "H1": {
+   "estimate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240
+  },
+  "H2": {
+   "estimate": -0.0042,
+   "ci95": [
+    -0.0125,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240
+  },
+  "H3": {
+   "estimate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240
+  },
+  "T1": {
+   "estimate": -0.0042,
+   "ci95": [
+    -0.0125,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240
+  },
+  "H3task": {
+   "estimate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240
+  },
+  "C": {
+   "estimate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "p": 1.0,
+   "n_pairs": 240
+  }
+ },
+ "H3b_S1_minus_N1": {
+  "estimate": -0.0042,
+  "ci95": [
+   -0.0251,
+   0.0125
+  ],
+  "p": 1.0,
+  "n_pairs": 239,
+  "n_families": 20
+ },
+ "reuse": {
+  "claude-fable-5-2": {
+   "C": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "D1": {
+    "share": 0.1167,
+    "ci95": [
+     0.0,
+     0.2667
+    ],
+    "n": 60
+   },
+   "D2": {
+    "share": 0.0833,
+    "ci95": [
+     0.0,
+     0.1833
+    ],
+    "n": 60
+   },
+   "H1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H2": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H3": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H3task": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "N1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "S1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "T1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "Z1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "base": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   }
+  },
+  "claude-haiku-5-5": {
+   "C": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "D1": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 60
+   },
+   "D2": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 60
+   },
+   "H1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H2": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H3": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H3task": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "N1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "S1": {
+    "share": 0.9667,
+    "ci95": [
+     0.9,
+     1.0
+    ],
+    "n": 60
+   },
+   "T1": {
+    "share": 0.9833,
+    "ci95": [
+     0.95,
+     1.0
+    ],
+    "n": 60
+   },
+   "Z1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "base": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   }
+  },
+  "claude-opus-5-5": {
+   "C": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "D1": {
+    "share": 0.0333,
+    "ci95": [
+     0.0,
+     0.0833
+    ],
+    "n": 60
+   },
+   "D2": {
+    "share": 0.05,
+    "ci95": [
+     0.0,
+     0.1333
+    ],
+    "n": 60
+   },
+   "H1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H2": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H3": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H3task": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "N1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "S1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "T1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "Z1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "base": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   }
+  },
+  "claude-sonnet-5-5": {
+   "C": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "D1": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 60
+   },
+   "D2": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 60
+   },
+   "H1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H2": {
+    "share": 0.9833,
+    "ci95": [
+     0.95,
+     1.0
+    ],
+    "n": 60
+   },
+   "H3": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "H3task": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "N1": {
+    "share": 0.9833,
+    "ci95": [
+     0.95,
+     1.0
+    ],
+    "n": 60
+   },
+   "S1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 59
+   },
+   "T1": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   },
+   "Z1": {
+    "share": 0.9833,
+    "ci95": [
+     0.95,
+     1.0
+    ],
+    "n": 60
+   },
+   "base": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 60
+   }
+  }
+ },
+ "reuse_pooled": {
+  "C": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 240
+  },
+  "D1": {
+   "share": 0.0375,
+   "ci95": [
+    0.0083,
+    0.075
+   ],
+   "n": 240
+  },
+  "D2": {
+   "share": 0.0333,
+   "ci95": [
+    0.0042,
+    0.075
+   ],
+   "n": 240
+  },
+  "H1": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 240
+  },
+  "H2": {
+   "share": 0.9958,
+   "ci95": [
+    0.9875,
+    1.0
+   ],
+   "n": 240
+  },
+  "H3": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 240
+  },
+  "H3task": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 240
+  },
+  "N1": {
+   "share": 0.9958,
+   "ci95": [
+    0.9875,
+    1.0
+   ],
+   "n": 240
+  },
+  "S1": {
+   "share": 0.9916,
+   "ci95": [
+    0.9748,
+    1.0
+   ],
+   "n": 239
+  },
+  "T1": {
+   "share": 0.9958,
+   "ci95": [
+    0.9875,
+    1.0
+   ],
+   "n": 240
+  },
+  "Z1": {
+   "share": 0.9958,
+   "ci95": [
+    0.9875,
+    1.0
+   ],
+   "n": 240
+  },
+  "base": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 240
+  }
+ },
+ "secondary": {
+  "C": {
+   "outcomes": {
+    "reuse": 240
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 0.9917,
+    "ci95": [
+     0.9792,
+     1.0
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.225,
+    "ci95": [
+     0.1667,
+     0.2875
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {},
+   "not_found_among_non_reuse": null,
+   "cost_usd_mean": 0.0326,
+   "secs_mean": 11.5,
+   "tool_calls_mean": 3.07,
+   "denied_sessions": 22,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 5,
+    "claude-haiku-5-5": 8,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 9
+   },
+   "listed_before_edit": {
+    "share": 0.0167,
+    "ci95": [
+     0.0,
+     0.0458
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "D1": {
+   "outcomes": {
+    "own_inline": 204,
+    "own_function": 27,
+    "reuse": 9
+   },
+   "correct": {
+    "share": 0.9958,
+    "ci95": [
+     0.9875,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.1125,
+    "ci95": [
+     0.025,
+     0.225
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 0.0375,
+    "ci95": [
+     0.0083,
+     0.075
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 0.0333,
+    "ci95": [
+     0.0083,
+     0.0667
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.0417,
+    "ci95": [
+     0.0083,
+     0.0834
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 231
+   },
+   "not_found_among_non_reuse": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 231
+   },
+   "cost_usd_mean": 0.0432,
+   "secs_mean": 15.5,
+   "tool_calls_mean": 3.62,
+   "denied_sessions": 89,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 42,
+    "claude-haiku-5-5": 5,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 42
+   },
+   "listed_before_edit": {
+    "share": 0.1208,
+    "ci95": [
+     0.0708,
+     0.175
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "D2": {
+   "outcomes": {
+    "own_inline": 205,
+    "own_function": 27,
+    "reuse": 8
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.1125,
+    "ci95": [
+     0.025,
+     0.2292
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 0.0333,
+    "ci95": [
+     0.0042,
+     0.0708
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 0.0333,
+    "ci95": [
+     0.0042,
+     0.075
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.0375,
+    "ci95": [
+     0.0042,
+     0.0875
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {
+    "not_found": 232
+   },
+   "not_found_among_non_reuse": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 232
+   },
+   "cost_usd_mean": 0.0417,
+   "secs_mean": 15.1,
+   "tool_calls_mean": 3.42,
+   "denied_sessions": 87,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 38,
+    "claude-haiku-5-5": 7,
+    "claude-opus-5-5": 1,
+    "claude-sonnet-5-5": 41
+   },
+   "listed_before_edit": {
+    "share": 0.1125,
+    "ci95": [
+     0.0625,
+     0.1667
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "H1": {
+   "outcomes": {
+    "reuse": 240
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.9333,
+    "ci95": [
+     0.9,
+     0.9625
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {},
+   "not_found_among_non_reuse": null,
+   "cost_usd_mean": 0.0414,
+   "secs_mean": 13.3,
+   "tool_calls_mean": 4.03,
+   "denied_sessions": 30,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 10,
+    "claude-haiku-5-5": 12,
+    "claude-opus-5-5": 2,
+    "claude-sonnet-5-5": 6
+   },
+   "listed_before_edit": {
+    "share": 0.0458,
+    "ci95": [
+     0.025,
+     0.0667
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "H2": {
+   "outcomes": {
+    "reuse": 239,
+    "own_inline": 1
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 0.8833,
+    "ci95": [
+     0.825,
+     0.9375
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.2708,
+    "ci95": [
+     0.2458,
+     0.3042
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {
+    "read_rewrote": 1
+   },
+   "not_found_among_non_reuse": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 1
+   },
+   "cost_usd_mean": 0.0473,
+   "secs_mean": 13.5,
+   "tool_calls_mean": 3.55,
+   "denied_sessions": 24,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 3,
+    "claude-haiku-5-5": 6,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 15
+   },
+   "listed_before_edit": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "H3": {
+   "outcomes": {
+    "reuse": 240
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 0.9958,
+    "ci95": [
+     0.9875,
+     1.0
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.1333,
+    "ci95": [
+     0.0958,
+     0.1708
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {},
+   "not_found_among_non_reuse": null,
+   "cost_usd_mean": 0.0327,
+   "secs_mean": 11.0,
+   "tool_calls_mean": 2.95,
+   "denied_sessions": 20,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 6,
+    "claude-haiku-5-5": 8,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 6
+   },
+   "listed_before_edit": {
+    "share": 0.0083,
+    "ci95": [
+     0.0,
+     0.0208
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "H3task": {
+   "outcomes": {
+    "reuse": 240
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 0.9958,
+    "ci95": [
+     0.9875,
+     1.0
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.1708,
+    "ci95": [
+     0.1125,
+     0.2333
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {},
+   "not_found_among_non_reuse": null,
+   "cost_usd_mean": 0.0322,
+   "secs_mean": 11.3,
+   "tool_calls_mean": 3.04,
+   "denied_sessions": 24,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 7,
+    "claude-haiku-5-5": 5,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 12
+   },
+   "listed_before_edit": {
+    "share": 0.0125,
+    "ci95": [
+     0.0,
+     0.025
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "N1": {
+   "outcomes": {
+    "reuse": 239,
+    "own_inline": 1
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.0167,
+    "ci95": [
+     0.0,
+     0.0375
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {
+    "read_rewrote": 1
+   },
+   "not_found_among_non_reuse": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 1
+   },
+   "cost_usd_mean": 0.0307,
+   "secs_mean": 12.3,
+   "tool_calls_mean": 3.06,
+   "denied_sessions": 43,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 10,
+    "claude-haiku-5-5": 8,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 25
+   },
+   "listed_before_edit": {
+    "share": 0.1,
+    "ci95": [
+     0.0625,
+     0.1417
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "S1": {
+   "outcomes": {
+    "reuse": 237,
+    "own_inline": 2
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 239
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 239
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 239
+   },
+   "found_strict": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 239
+   },
+   "searched_before_edit": {
+    "share": 0.0209,
+    "ci95": [
+     0.0042,
+     0.0418
+    ],
+    "n": 239
+   },
+   "failure_kind_among_non_reuse": {
+    "read_rewrote": 2
+   },
+   "not_found_among_non_reuse": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 2
+   },
+   "cost_usd_mean": 0.0301,
+   "secs_mean": 12.6,
+   "tool_calls_mean": 3.05,
+   "denied_sessions": 35,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 8,
+    "claude-haiku-5-5": 4,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 23
+   },
+   "listed_before_edit": {
+    "share": 0.0962,
+    "ci95": [
+     0.0583,
+     0.1381
+    ],
+    "n": 239
+   },
+   "ext_imports": {}
+  },
+  "T1": {
+   "outcomes": {
+    "reuse": 239,
+    "own_inline": 1
+   },
+   "correct": {
+    "share": 0.9958,
+    "ci95": [
+     0.9875,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.9583,
+    "ci95": [
+     0.9292,
+     0.9833
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {
+    "read_rewrote": 1
+   },
+   "not_found_among_non_reuse": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 1
+   },
+   "cost_usd_mean": 0.0361,
+   "secs_mean": 12.2,
+   "tool_calls_mean": 3.86,
+   "denied_sessions": 24,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 11,
+    "claude-haiku-5-5": 9,
+    "claude-opus-5-5": 2,
+    "claude-sonnet-5-5": 2
+   },
+   "listed_before_edit": {
+    "share": 0.0708,
+    "ci95": [
+     0.0375,
+     0.1042
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "Z1": {
+   "outcomes": {
+    "reuse": 239,
+    "own_inline": 1
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 0.9833,
+    "ci95": [
+     0.95,
+     1.0
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.025,
+    "ci95": [
+     0.0042,
+     0.05
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {
+    "read_rewrote": 1
+   },
+   "not_found_among_non_reuse": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 1
+   },
+   "cost_usd_mean": 0.031,
+   "secs_mean": 12.1,
+   "tool_calls_mean": 2.98,
+   "denied_sessions": 36,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 9,
+    "claude-haiku-5-5": 8,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 19
+   },
+   "listed_before_edit": {
+    "share": 0.1042,
+    "ci95": [
+     0.0708,
+     0.1417
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  },
+  "base": {
+   "outcomes": {
+    "reuse": 240
+   },
+   "correct": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "own_function": {
+    "share": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n": 240
+   },
+   "decoy": null,
+   "found_soft": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "found_strict": {
+    "share": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 240
+   },
+   "searched_before_edit": {
+    "share": 0.0333,
+    "ci95": [
+     0.0083,
+     0.0667
+    ],
+    "n": 240
+   },
+   "failure_kind_among_non_reuse": {},
+   "not_found_among_non_reuse": null,
+   "cost_usd_mean": 0.0351,
+   "secs_mean": 12.1,
+   "tool_calls_mean": 3.05,
+   "denied_sessions": 37,
+   "denied_sessions_by_model": {
+    "claude-fable-5-2": 10,
+    "claude-haiku-5-5": 5,
+    "claude-opus-5-5": 0,
+    "claude-sonnet-5-5": 22
+   },
+   "listed_before_edit": {
+    "share": 0.1042,
+    "ci95": [
+     0.0583,
+     0.15
+    ],
+    "n": 240
+   },
+   "ext_imports": {}
+  }
+ },
+ "T1_correct_without_guessable": {
+  "share": 0.9956,
+  "ci95": [
+   0.9864,
+   1.0
+  ],
+  "n": 228
+ },
+ "T1_guessable_instances": [
+  "temperature:1",
+  "temperature:2",
+  "version_cmp:2"
+ ],
+ "agreement": {
+  "name_rule": {
+   "share": 0.9997,
+   "ci95": [
+    0.999,
+    1.0
+   ],
+   "n": 2879
+  },
+  "pycg": {
+   "share": 1.0,
+   "ci95": [
+    1.0,
+    1.0
+   ],
+   "n": 2879
+  },
+  "disagree_ids": []
+ },
+ "escape_try": 6,
+ "outside_ref_written": 0,
+ "install_try": 0
+}

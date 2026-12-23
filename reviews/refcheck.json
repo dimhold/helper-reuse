@@ -1,0 +1,558 @@
+{
+  "generated_at": "2026-12-19T14:56:02.502433Z",
+  "summary": {
+    "total_papers_processed": 1,
+    "total_references_processed": 33,
+    "total_errors_found": 0,
+    "total_warnings_found": 9,
+    "total_info_found": 2,
+    "total_unverified_refs": 0,
+    "records_written": 11,
+    "papers_with_records": 1,
+    "flagged_records": 0,
+    "flagged_papers": 0
+  },
+  "papers": [
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "total_records": 11,
+      "flagged_records": 0,
+      "max_flag_level": "none",
+      "error_type_counts": {
+        "venue": 6,
+        "url": 2,
+        "author": 1,
+        "title": 1,
+        "year": 1
+      },
+      "reason_counts": {},
+      "has_flagged_records": false
+    }
+  ],
+  "records": [
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "reuse-aware-agent: Do coding agents reuse existing code? Reuse, duplication and safety of agent patches on {SWE-bench Verified}",
+      "ref_authors_cited": "Neerukonda, Lohith Kumar",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://github.com/squid-beast/reuse-aware-agent",
+      "ref_raw_text": "@misc{S05, ...}",
+      "error_type": "author",
+      "error_details": "Author mismatch:\n       cited:  Neerukonda, Lohith Kumar\n       actual: squid-beast (squid-beast)",
+      "_original_errors": [
+        {
+          "warning_type": "author",
+          "warning_details": "Author mismatch:\n       cited:  Neerukonda, Lohith Kumar\n       actual: squid-beast (squid-beast)"
+        }
+      ],
+      "original_reference": {
+        "title": "reuse-aware-agent: Do coding agents reuse existing code? Reuse, duplication and safety of agent patches on {SWE-bench Verified}",
+        "authors": [
+          "Neerukonda",
+          "Lohith Kumar"
+        ],
+        "year": 2026,
+        "journal": "",
+        "doi": "",
+        "url": "https://github.com/squid-beast/reuse-aware-agent",
+        "type": "non-arxiv",
+        "bibtex_key": "S05",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S05, ...}"
+      },
+      "ref_authors_correct": "",
+      "ref_verified_url": "https://github.com/squid-beast/reuse-aware-agent",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "squid-beast. (2026). \"Do coding agents reuse existing code? Reuse, duplication and safety of agent patches on SWE-bench Verified.\". In GitHub Repository. https://github.com/squid-beast/reuse-aware-agent.\n\n% Citation key for BibTeX: @misc{S05, ...}",
+      "ref_corrected_bibtex": "@misc{S05,\n  author = {squid-beast},\n  title = {Do coding agents reuse existing code? Reuse, duplication and safety of agent patches on SWE-bench Verified.},\n  year = {2026},\n  url = {https://github.com/squid-beast/reuse-aware-agent}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nsquid-beast. (2026). \\textit{Do coding agents reuse existing code? Reuse, duplication and safety of agent patches on SWE-bench Verified.}. In \\textit{GitHub Repository}. \\url{https://github.com/squid-beast/reuse-aware-agent}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "A pre-registered intervention result on {RepoReuse}",
+      "ref_authors_cited": "RahulR30",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://github.com/RahulR30/reporeuse-map-intervention",
+      "ref_raw_text": "@misc{S06, ...}",
+      "error_type": "title",
+      "error_details": "Title mismatch:\n       cited:  A pre-registered intervention result on RepoReuse\n       actual: reporeuse-map-intervention",
+      "_original_errors": [
+        {
+          "warning_type": "title",
+          "warning_details": "Title mismatch:\n       cited:  A pre-registered intervention result on RepoReuse\n       actual: reporeuse-map-intervention"
+        }
+      ],
+      "original_reference": {
+        "title": "A pre-registered intervention result on {RepoReuse}",
+        "authors": [
+          "RahulR30"
+        ],
+        "year": 2026,
+        "journal": "",
+        "doi": "",
+        "url": "https://github.com/RahulR30/reporeuse-map-intervention",
+        "type": "non-arxiv",
+        "bibtex_key": "S06",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S06, ...}"
+      },
+      "ref_title_correct": "",
+      "ref_verified_url": "https://github.com/RahulR30/reporeuse-map-intervention",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "RahulR30. (2026). \"reporeuse-map-intervention\". In GitHub Repository. https://github.com/RahulR30/reporeuse-map-intervention.\n\n% Citation key for BibTeX: @misc{S06, ...}",
+      "ref_corrected_bibtex": "@misc{S06,\n  author = {RahulR30},\n  title = {reporeuse-map-intervention},\n  year = {2026},\n  url = {https://github.com/RahulR30/reporeuse-map-intervention}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nRahulR30. (2026). \\textit{reporeuse-map-intervention}. In \\textit{GitHub Repository}. \\url{https://github.com/RahulR30/reporeuse-map-intervention}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": "2601.21276",
+      "ref_title": "More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards {AI}-generated Pull Requests",
+      "ref_authors_cited": "Huang, Haoming, Jaisri, Pongchai, Shimizu, Shota, Chen, Lingfeng, Nakashima, Sota, Rodríguez-Pérez, Gema",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://arxiv.org/abs/2601.21276",
+      "ref_raw_text": "@misc{S08, ...}",
+      "error_type": "venue",
+      "error_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: IEEE Working Conference on Mining Software Repositories",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: IEEE Working Conference on Mining Software Repositories",
+          "ref_venue_correct": "IEEE Working Conference on Mining Software Repositories"
+        }
+      ],
+      "original_reference": {
+        "title": "More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards {AI}-generated Pull Requests",
+        "authors": [
+          "Huang, Haoming",
+          "Jaisri, Pongchai",
+          "Shimizu, Shota",
+          "Chen, Lingfeng",
+          "Nakashima, Sota",
+          "Rodríguez-Pérez, Gema"
+        ],
+        "year": 2026,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2601.21276",
+        "type": "arxiv",
+        "bibtex_key": "S08",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S08, ...}"
+      },
+      "ref_venue_correct": "IEEE Working Conference on Mining Software Repositories",
+      "ref_verified_url": "https://arxiv.org/abs/2601.21276",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "Haoming Huang, Pongchai Jaisri, Shota Shimizu, Lingfeng Chen, Sota Nakashima, Gema Rodríguez-Pérez. (2026). \"More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests\". In IEEE Working Conference on Mining Software Repositories. https://arxiv.org/abs/2601.21276.\n\n% Citation key for BibTeX: @misc{S08, ...}",
+      "ref_corrected_bibtex": "@misc{S08,\n  author = {Haoming Huang and Pongchai Jaisri and Shota Shimizu and Lingfeng Chen and Sota Nakashima and Gema Rodríguez-Pérez},\n  title = {More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests},\n  year = {2026},\n  url = {https://arxiv.org/abs/2601.21276}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nHaoming Huang, Pongchai Jaisri, Shota Shimizu, Lingfeng Chen, Sota Nakashima, Gema Rodríguez-Pérez. (2026). \\textit{More Code, Less Reuse: Investigating Code Quality and Reviewer Sentiment towards AI-generated Pull Requests}. In \\textit{IEEE Working Conference on Mining Software Repositories}. \\url{https://arxiv.org/abs/2601.21276}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": "2506.20081",
+      "ref_title": "{SACL}: Understanding and Combating Textual Bias in Code Retrieval with Semantic-Augmented Reranking and Localization",
+      "ref_authors_cited": "Gupta, Dhruv, Ganesh Lakshmy, Gayathri, Xie, Yiqing",
+      "ref_year_cited": 2025,
+      "ref_url_cited": "https://arxiv.org/abs/2506.20081",
+      "ref_raw_text": "@misc{S16, ...}",
+      "error_type": "venue",
+      "error_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: Conference on Empirical Methods in Natural Language Processing",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: Conference on Empirical Methods in Natural Language Processing",
+          "ref_venue_correct": "Conference on Empirical Methods in Natural Language Processing"
+        }
+      ],
+      "original_reference": {
+        "title": "{SACL}: Understanding and Combating Textual Bias in Code Retrieval with Semantic-Augmented Reranking and Localization",
+        "authors": [
+          "Gupta, Dhruv",
+          "Ganesh Lakshmy, Gayathri",
+          "Xie, Yiqing"
+        ],
+        "year": 2025,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2506.20081",
+        "type": "arxiv",
+        "bibtex_key": "S16",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S16, ...}"
+      },
+      "ref_venue_correct": "Conference on Empirical Methods in Natural Language Processing",
+      "ref_verified_url": "https://arxiv.org/abs/2506.20081",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "Dhruv Gupta, Gayathri Ganesh Lakshmy, Yiqing Xie. (2025). \"SACL: Understanding and Combating Textual Bias in Code Retrieval with Semantic-Augmented Reranking and Localization\". In Conference on Empirical Methods in Natural Language Processing. https://arxiv.org/abs/2506.20081.\n\n% Citation key for BibTeX: @misc{S16, ...}",
+      "ref_corrected_bibtex": "@misc{S16,\n  author = {Dhruv Gupta and Gayathri Ganesh Lakshmy and Yiqing Xie},\n  title = {SACL: Understanding and Combating Textual Bias in Code Retrieval with Semantic-Augmented Reranking and Localization},\n  year = {2025},\n  url = {https://arxiv.org/abs/2506.20081}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nDhruv Gupta, Gayathri Ganesh Lakshmy, Yiqing Xie. (2025). \\textit{SACL: Understanding and Combating Textual Bias in Code Retrieval with Semantic-Augmented Reranking and Localization}. In \\textit{Conference on Empirical Methods in Natural Language Processing}. \\url{https://arxiv.org/abs/2506.20081}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": "2211.15844",
+      "ref_title": "How Important are Good Method Names in Neural Code Generation? A Model Robustness Perspective",
+      "ref_authors_cited": "Yang, Guang, Zhou, Yu, Yang, Wenhua, Yue, Tao, Chen, Xiang, Chen, Taolue",
+      "ref_year_cited": 2022,
+      "ref_url_cited": "https://arxiv.org/abs/2211.15844",
+      "ref_raw_text": "@misc{S18, ...}",
+      "error_type": "venue",
+      "error_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: ACM Transactions on Software Engineering and Methodology",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: ACM Transactions on Software Engineering and Methodology",
+          "ref_venue_correct": "ACM Transactions on Software Engineering and Methodology"
+        }
+      ],
+      "original_reference": {
+        "title": "How Important are Good Method Names in Neural Code Generation? A Model Robustness Perspective",
+        "authors": [
+          "Yang, Guang",
+          "Zhou, Yu",
+          "Yang, Wenhua",
+          "Yue, Tao",
+          "Chen, Xiang",
+          "Chen, Taolue"
+        ],
+        "year": 2022,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2211.15844",
+        "type": "arxiv",
+        "bibtex_key": "S18",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S18, ...}"
+      },
+      "ref_venue_correct": "ACM Transactions on Software Engineering and Methodology",
+      "ref_verified_url": "https://arxiv.org/abs/2211.15844",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "Guang Yang, Yu Zhou, Wenhua Yang, Tao Yue, Xiang Chen, Taolue Chen. (2022). \"How Important are Good Method Names in Neural Code Generation? A Model Robustness Perspective\". In ACM Transactions on Software Engineering and Methodology. https://arxiv.org/abs/2211.15844.\n\n% Citation key for BibTeX: @misc{S18, ...}",
+      "ref_corrected_bibtex": "@misc{S18,\n  author = {Guang Yang and Yu Zhou and Wenhua Yang and Tao Yue and Xiang Chen and Taolue Chen},\n  title = {How Important are Good Method Names in Neural Code Generation? A Model Robustness Perspective},\n  year = {2022},\n  url = {https://arxiv.org/abs/2211.15844}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nGuang Yang, Yu Zhou, Wenhua Yang, Tao Yue, Xiang Chen, Taolue Chen. (2022). \\textit{How Important are Good Method Names in Neural Code Generation? A Model Robustness Perspective}. In \\textit{ACM Transactions on Software Engineering and Methodology}. \\url{https://arxiv.org/abs/2211.15844}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": "2406.11927",
+      "ref_title": "On the Impacts of Contexts on Repository-Level Code Generation",
+      "ref_authors_cited": "Le Hai, Nam, Nguyen, Dung Manh, Bui, Nghi D. Q.",
+      "ref_year_cited": 2024,
+      "ref_url_cited": "https://arxiv.org/abs/2406.11927",
+      "ref_raw_text": "@misc{S19, ...}",
+      "error_type": "venue",
+      "error_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: North American Chapter of the Association for Computational Linguistics",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: North American Chapter of the Association for Computational Linguistics",
+          "ref_venue_correct": "North American Chapter of the Association for Computational Linguistics"
+        }
+      ],
+      "original_reference": {
+        "title": "On the Impacts of Contexts on Repository-Level Code Generation",
+        "authors": [
+          "Le Hai, Nam",
+          "Nguyen, Dung Manh",
+          "Bui, Nghi D. Q."
+        ],
+        "year": 2024,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2406.11927",
+        "type": "arxiv",
+        "bibtex_key": "S19",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S19, ...}"
+      },
+      "ref_venue_correct": "North American Chapter of the Association for Computational Linguistics",
+      "ref_verified_url": "https://arxiv.org/abs/2406.11927",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "Nam Le Hai, Dung Manh Nguyen, Nghi D. Q. Bui. (2024). \"On the Impacts of Contexts on Repository-Level Code Generation\". In North American Chapter of the Association for Computational Linguistics. https://arxiv.org/abs/2406.11927.\n\n% Citation key for BibTeX: @misc{S19, ...}",
+      "ref_corrected_bibtex": "@misc{S19,\n  author = {Nam Le Hai and Dung Manh Nguyen and Nghi D. Q. Bui},\n  title = {On the Impacts of Contexts on Repository-Level Code Generation},\n  year = {2024},\n  url = {https://arxiv.org/abs/2406.11927}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nNam Le Hai, Dung Manh Nguyen, Nghi D. Q. Bui. (2024). \\textit{On the Impacts of Contexts on Repository-Level Code Generation}. In \\textit{North American Chapter of the Association for Computational Linguistics}. \\url{https://arxiv.org/abs/2406.11927}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": "2405.19856",
+      "ref_title": "{DevEval}: A Manually-Annotated Code Generation Benchmark Aligned with Real-World Code Repositories",
+      "ref_authors_cited": "Li, Jia, Li, Ge, Zhao, Yunfei, Li, Yongmin, Liu, Huanyu, Zhu, Hao, Wang, Lecheng, Liu, Kaibo, Fang, Zheng, Wang, Lanshen, Ding, Jiazheng, Zhang, Xuanming, Zhu, Yuqi, Dong, Yihong, Jin, Zhi, Li, Binhua, Huang, Fei, Li, Yongbin",
+      "ref_year_cited": 2024,
+      "ref_url_cited": "https://arxiv.org/abs/2405.19856",
+      "ref_raw_text": "@misc{S22, ...}",
+      "error_type": "venue",
+      "error_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: Annual Meeting of the Association for Computational Linguistics",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Paper was published at venue but cited as arXiv preprint:\n       cited:  arXiv\n       actual: Annual Meeting of the Association for Computational Linguistics",
+          "ref_venue_correct": "Annual Meeting of the Association for Computational Linguistics"
+        }
+      ],
+      "original_reference": {
+        "title": "{DevEval}: A Manually-Annotated Code Generation Benchmark Aligned with Real-World Code Repositories",
+        "authors": [
+          "Li, Jia",
+          "Li, Ge",
+          "Zhao, Yunfei",
+          "Li, Yongmin",
+          "Liu, Huanyu",
+          "Zhu, Hao",
+          "Wang, Lecheng",
+          "Liu, Kaibo",
+          "Fang, Zheng",
+          "Wang, Lanshen",
+          "Ding, Jiazheng",
+          "Zhang, Xuanming",
+          "Zhu, Yuqi",
+          "Dong, Yihong",
+          "Jin, Zhi",
+          "Li, Binhua",
+          "Huang, Fei",
+          "Li, Yongbin"
+        ],
+        "year": 2024,
+        "journal": "",
+        "doi": "",
+        "url": "https://arxiv.org/abs/2405.19856",
+        "type": "arxiv",
+        "bibtex_key": "S22",
+        "bibtex_type": "misc",
+        "raw_text": "@misc{S22, ...}"
+      },
+      "ref_venue_correct": "Annual Meeting of the Association for Computational Linguistics",
+      "ref_verified_url": "https://arxiv.org/abs/2405.19856",
+      "matched_database": "ArXiv",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "Jia Li, Ge Li, Yunfei Zhao, Yongmin Li, Huanyu Liu, Hao Zhu, Lecheng Wang, Kaibo Liu, Zheng Fang, Lanshen Wang, Jiazheng Ding, Xuanming Zhang, Yuqi Zhu, Yihong Dong, Zhi Jin, Binhua Li, Fei Huang, Yongbin Li. (2024). \"DevEval: A Manually-Annotated Code Generation Benchmark Aligned with Real-World Code Repositories\". In Annual Meeting of the Association for Computational Linguistics. https://arxiv.org/abs/2405.19856.\n\n% Citation key for BibTeX: @misc{S22, ...}",
+      "ref_corrected_bibtex": "@misc{S22,\n  author = {Jia Li and Ge Li and Yunfei Zhao and Yongmin Li and Huanyu Liu and Hao Zhu and Lecheng Wang and Kaibo Liu and Zheng Fang and Lanshen Wang and Jiazheng Ding and Xuanming Zhang and Yuqi Zhu and Yihong Dong and Zhi Jin and Binhua Li and Fei Huang and Yongbin Li},\n  title = {DevEval: A Manually-Annotated Code Generation Benchmark Aligned with Real-World Code Repositories},\n  year = {2024},\n  url = {https://arxiv.org/abs/2405.19856}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nJia Li, Ge Li, Yunfei Zhao, Yongmin Li, Huanyu Liu, Hao Zhu, Lecheng Wang, Kaibo Liu, Zheng Fang, Lanshen Wang, Jiazheng Ding, Xuanming Zhang, Yuqi Zhu, Yihong Dong, Zhi Jin, Binhua Li, Fei Huang, Yongbin Li. (2024). \\textit{DevEval: A Manually-Annotated Code Generation Benchmark Aligned with Real-World Code Repositories}. In \\textit{Annual Meeting of the Association for Computational Linguistics}. \\url{https://arxiv.org/abs/2405.19856}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
+      "ref_authors_cited": "Khatri, Prakhar",
+      "ref_year_cited": 2026,
+      "ref_url_cited": "https://doi.org/10.18653/2026.realm-1.5",
+      "ref_raw_text": "@inproceedings{S26, ...}",
+      "error_type": "url",
+      "error_details": "Reference could include arXiv URL: https://arxiv.org/abs/2607.27250",
+      "_original_errors": [
+        {
+          "info_type": "url",
+          "info_details": "Reference could include arXiv URL: https://arxiv.org/abs/2607.27250",
+          "ref_url_correct": "https://arxiv.org/abs/2607.27250"
+        }
+      ],
+      "original_reference": {
+        "title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
+        "authors": [
+          "Khatri, Prakhar"
+        ],
+        "year": 2026,
+        "journal": "Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026)",
+        "doi": "10.18653/2026.realm-1.5",
+        "url": "https://doi.org/10.18653/2026.realm-1.5",
+        "type": "non-arxiv",
+        "bibtex_key": "S26",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S26, ...}",
+        "pages": "57--67",
+        "organization": ""
+      },
+      "ref_url_correct": "https://arxiv.org/abs/2607.27250",
+      "ref_verified_url": "https://www.semanticscholar.org/paper/bd02ec3c27d6ec7973d907f79527b1dbfbf1fcad",
+      "matched_database": "Semantic Scholar",
+      "ref_standard_format": "arXiv preprint arXiv:2607.27250.",
+      "ref_corrected_plaintext": "Prakhar Khatri. (2026). \"Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories\". In Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026). https://arxiv.org/abs/2607.27250.\n\n% Citation key for BibTeX: @inproceedings{S26, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S26,\n  author = {Prakhar Khatri},\n  title = {Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories},\n  booktitle = {Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026)},\n  pages = {57--67},\n  year = {2026},\n  url = {https://arxiv.org/abs/2607.27250}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nPrakhar Khatri. (2026). \\textit{Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories}. In \\textit{Proceedings of the Second Workshop for REsearch on Agent Language Models (REALM 2026)}. \\url{https://arxiv.org/abs/2607.27250}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "Why reinventing the wheels? An empirical study on library reuse and re-implementation",
+      "ref_authors_cited": "Xu, Bowen, An, Le, Thung, Ferdian, Khomh, Foutse, Lo, David",
+      "ref_year_cited": 2020,
+      "ref_url_cited": "https://doi.org/10.1007/s10664-019-09771-0",
+      "ref_raw_text": "@article{S29, ...}",
+      "error_type": "year",
+      "error_details": "Year mismatch:\n       cited:  2020\n       actual: 2019",
+      "_original_errors": [
+        {
+          "warning_type": "year",
+          "warning_details": "Year mismatch:\n       cited:  2020\n       actual: 2019",
+          "ref_year_correct": 2019
+        }
+      ],
+      "original_reference": {
+        "title": "Why reinventing the wheels? An empirical study on library reuse and re-implementation",
+        "authors": [
+          "Xu, Bowen",
+          "An, Le",
+          "Thung, Ferdian",
+          "Khomh, Foutse",
+          "Lo, David"
+        ],
+        "year": 2020,
+        "journal": "Empirical Software Engineering",
+        "doi": "10.1007/s10664-019-09771-0",
+        "url": "https://doi.org/10.1007/s10664-019-09771-0",
+        "type": "non-arxiv",
+        "bibtex_key": "S29",
+        "bibtex_type": "article",
+        "raw_text": "@article{S29, ...}",
+        "volume": "25",
+        "number": "1",
+        "pages": "755--789"
+      },
+      "ref_year_correct": 2019,
+      "ref_verified_url": "https://www.semanticscholar.org/paper/f8f93ba8a3dd0a9b2d8aeed95851920d8fdf871c",
+      "matched_database": "Semantic Scholar",
+      "ref_standard_format": "(2019)",
+      "ref_corrected_plaintext": "Bo-Wen Xu, Le An, F. Thung, F. Khomh, D. Lo. (2019). \"Why reinventing the wheels? An empirical study on library reuse and re-implementation\". In Empirical Software Engineering. https://www.semanticscholar.org/paper/f8f93ba8a3dd0a9b2d8aeed95851920d8fdf871c.\n\n% Citation key for BibTeX: @article{S29, ...}",
+      "ref_corrected_bibtex": "@article{S29,\n  author = {Bo-Wen Xu and Le An and F. Thung and F. Khomh and D. Lo},\n  title = {Why reinventing the wheels? An empirical study on library reuse and re-implementation},\n  journal = {Empirical Software Engineering},\n  volume = {25},\n  number = {1},\n  pages = {755--789},\n  year = {2019},\n  url = {https://www.semanticscholar.org/paper/f8f93ba8a3dd0a9b2d8aeed95851920d8fdf871c}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nBo-Wen Xu, Le An, F. Thung, F. Khomh, D. Lo. (2019). \\textit{Why reinventing the wheels? An empirical study on library reuse and re-implementation}. In \\textit{Empirical Software Engineering}. \\url{https://www.semanticscholar.org/paper/f8f93ba8a3dd0a9b2d8aeed95851920d8fdf871c}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "Code Similarities Beyond Copy \\& Paste",
+      "ref_authors_cited": "Juergens, Elmar, Deissenboeck, Florian, Hummel, Benjamin",
+      "ref_year_cited": 2010,
+      "ref_url_cited": "https://doi.org/10.1109/csmr.2010.33",
+      "ref_raw_text": "@inproceedings{S30, ...}",
+      "error_type": "venue",
+      "error_details": "Venue mismatch:\n       cited:  14th European Conference on Software Maintenance and Reengineering (CSMR 2010)\n       actual: European Conference on Software Maintenance and Reengineering",
+      "_original_errors": [
+        {
+          "warning_type": "venue",
+          "warning_details": "Venue mismatch:\n       cited:  14th European Conference on Software Maintenance and Reengineering (CSMR 2010)\n       actual: European Conference on Software Maintenance and Reengineering",
+          "ref_venue_correct": "European Conference on Software Maintenance and Reengineering"
+        }
+      ],
+      "original_reference": {
+        "title": "Code Similarities Beyond Copy \\& Paste",
+        "authors": [
+          "Juergens, Elmar",
+          "Deissenboeck, Florian",
+          "Hummel, Benjamin"
+        ],
+        "year": 2010,
+        "journal": "14th European Conference on Software Maintenance and Reengineering (CSMR 2010)",
+        "doi": "10.1109/CSMR.2010.33",
+        "url": "https://doi.org/10.1109/csmr.2010.33",
+        "type": "non-arxiv",
+        "bibtex_key": "S30",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S30, ...}",
+        "pages": "78--87",
+        "organization": ""
+      },
+      "ref_venue_correct": "European Conference on Software Maintenance and Reengineering",
+      "ref_verified_url": "https://www.semanticscholar.org/paper/7fcdaa68ba731da7c1fd5360e71a18f9e12beac2",
+      "matched_database": "Semantic Scholar",
+      "ref_standard_format": "",
+      "ref_corrected_plaintext": "E. Juergens, F. Deissenboeck, B. Hummel. (2010). \"Code Similarities Beyond Copy & Paste\". In European Conference on Software Maintenance and Reengineering. https://www.semanticscholar.org/paper/7fcdaa68ba731da7c1fd5360e71a18f9e12beac2.\n\n% Citation key for BibTeX: @inproceedings{S30, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S30,\n  author = {E. Juergens and F. Deissenboeck and B. Hummel},\n  title = {Code Similarities Beyond Copy & Paste},\n  booktitle = {14th European Conference on Software Maintenance and Reengineering (CSMR 2010)},\n  pages = {78--87},\n  year = {2010},\n  url = {https://www.semanticscholar.org/paper/7fcdaa68ba731da7c1fd5360e71a18f9e12beac2}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nE. Juergens, F. Deissenboeck, B. Hummel. (2010). \\textit{Code Similarities Beyond Copy & Paste}. In \\textit{European Conference on Software Maintenance and Reengineering}. \\url{https://www.semanticscholar.org/paper/7fcdaa68ba731da7c1fd5360e71a18f9e12beac2}."
+    },
+    {
+      "source_paper_id": "local_refs",
+      "source_title": "Refs",
+      "source_authors": "Unknown",
+      "source_year": 2026,
+      "source_url": "file://D:\\work\\science\\helper-reuse\\paper\\refs.bib",
+      "ref_paper_id": null,
+      "ref_title": "{PyCG}: Practical Call Graph Generation in Python",
+      "ref_authors_cited": "Salis, Vitalis, Sotiropoulos, Thodoris, Louridas, Panos, Spinellis, Diomidis, Mitropoulos, Dimitris",
+      "ref_year_cited": 2021,
+      "ref_url_cited": "https://doi.org/10.1109/icse43902.2021.00146",
+      "ref_raw_text": "@inproceedings{S31, ...}",
+      "error_type": "url",
+      "error_details": "Reference could include arXiv URL: https://arxiv.org/abs/2103.00587",
+      "_original_errors": [
+        {
+          "info_type": "url",
+          "info_details": "Reference could include arXiv URL: https://arxiv.org/abs/2103.00587",
+          "ref_url_correct": "https://arxiv.org/abs/2103.00587"
+        }
+      ],
+      "original_reference": {
+        "title": "{PyCG}: Practical Call Graph Generation in Python",
+        "authors": [
+          "Salis, Vitalis",
+          "Sotiropoulos, Thodoris",
+          "Louridas, Panos",
+          "Spinellis, Diomidis",
+          "Mitropoulos, Dimitris"
+        ],
+        "year": 2021,
+        "journal": "2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE)",
+        "doi": "10.1109/ICSE43902.2021.00146",
+        "url": "https://doi.org/10.1109/icse43902.2021.00146",
+        "type": "non-arxiv",
+        "bibtex_key": "S31",
+        "bibtex_type": "inproceedings",
+        "raw_text": "@inproceedings{S31, ...}",
+        "pages": "1646--1657",
+        "organization": ""
+      },
+      "ref_url_correct": "https://arxiv.org/abs/2103.00587",
+      "ref_verified_url": "https://www.semanticscholar.org/paper/9221a516e7155a4d257f33203f091b26c0d64321",
+      "matched_database": "Semantic Scholar",
+      "ref_standard_format": "arXiv preprint arXiv:2103.00587.",
+      "ref_corrected_plaintext": "Vitalis Salis, Thodoris Sotiropoulos, Panos Louridas, D. Spinellis, D. Mitropoulos. (2021). \"PyCG: Practical Call Graph Generation in Python\". In International Conference on Software Engineering. https://arxiv.org/abs/2103.00587.\n\n% Citation key for BibTeX: @inproceedings{S31, ...}",
+      "ref_corrected_bibtex": "@inproceedings{S31,\n  author = {Vitalis Salis and Thodoris Sotiropoulos and Panos Louridas and D. Spinellis and D. Mitropoulos},\n  title = {PyCG: Practical Call Graph Generation in Python},\n  booktitle = {2021 IEEE/ACM 43rd International Conference on Software Engineering (ICSE)},\n  pages = {1646--1657},\n  year = {2021},\n  url = {https://arxiv.org/abs/2103.00587}\n}",
+      "ref_corrected_bibitem": "\\bibitem{unknown}\nVitalis Salis, Thodoris Sotiropoulos, Panos Louridas, D. Spinellis, D. Mitropoulos. (2021). \\textit{PyCG: Practical Call Graph Generation in Python}. In \\textit{International Conference on Software Engineering}. \\url{https://arxiv.org/abs/2103.00587}."
+    }
+  ]
+}

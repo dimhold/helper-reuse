@@ -1,0 +1,302 @@
+{
+  "checks": [
+    {
+      "ranAt": "2026-12-19",
+      "cwd": "clean",
+      "label": "clean",
+      "contextFiles": [
+        {
+          "path": "~/.claude-session/CLAUDE.md",
+          "bytes": 0,
+          "sha256": null,
+          "kind": "instructions",
+          "keys": null,
+          "carriesInstructions": false
+        },
+        {
+          "path": "~/.claude-session/settings.json",
+          "bytes": 10371,
+          "sha256": "4ea719ae7f8c41b8472d9c16c45c7b064dcaccb2cee4acb6e708afbc0fd92e84",
+          "kind": "settings",
+          "keys": [
+            "autoMode",
+            "autoUpdatesChannel",
+            "effortLevel",
+            "enableAllProjectMcpServers",
+            "enabledPlugins",
+            "modelSettings",
+            "permissions",
+            "remoteControlAtStartup",
+            "showTurnDuration",
+            "skipDangerousModePermissionPrompt",
+            "skipWorkflowUsageWarning",
+            "statusLine",
+            "switchModelsOnFlag",
+            "theme",
+            "tui",
+            "useAutoModeDuringPlan",
+            "voiceEnabled"
+          ],
+          "carriesInstructions": false
+        },
+        {
+          "path": "~/.claude/CLAUDE.md",
+          "bytes": 1458,
+          "sha256": "96e25450e3e54beddcaf89131e5935bc25b556603dfce19cc3fdb0a6dd728fa1",
+          "kind": "instructions",
+          "keys": null,
+          "carriesInstructions": true
+        },
+        {
+          "path": "~/.claude/settings.json",
+          "bytes": 7980,
+          "sha256": "96c731d852897d818fd9d9dbf2644109126216420ce1e3811c51621da27a3a65",
+          "kind": "settings",
+          "keys": [
+            "autoMode",
+            "autoUpdatesChannel",
+            "editorMode",
+            "effortLevel",
+            "enableAllProjectMcpServers",
+            "enabledPlugins",
+            "modelSettings",
+            "permissions",
+            "remoteControlAtStartup",
+            "showTurnDuration",
+            "skipDangerousModePermissionPrompt",
+            "skipWorkflowUsageWarning",
+            "statusLine",
+            "switchModelsOnFlag",
+            "theme",
+            "tui",
+            "useAutoModeDuringPlan",
+            "voiceEnabled"
+          ],
+          "carriesInstructions": false
+        }
+      ],
+      "userExtras": {
+        "advisory": true,
+        "dirs": {
+          "~/.claude-session": {
+            "skills": 4,
+            "agents": 1,
+            "commands": 6,
+            "plugins": 13
+          },
+          "~/.claude": {
+            "skills": 4,
+            "agents": 1,
+            "commands": 6,
+            "plugins": 13
+          }
+        }
+      },
+      "clean": false
+    },
+    {
+      "ranAt": "2026-12-19",
+      "cwd": "project",
+      "label": "dirty",
+      "contextFiles": [
+        {
+          "path": "<run>/CLAUDE.md",
+          "bytes": 9200,
+          "sha256": "7427d41508d5d92686978e64e7ee93b712ca97bc03debc7257b43a9602edb0ab",
+          "kind": "instructions",
+          "keys": null,
+          "carriesInstructions": true
+        },
+        {
+          "path": "~/.claude-session/CLAUDE.md",
+          "bytes": 0,
+          "sha256": null,
+          "kind": "instructions",
+          "keys": null,
+          "carriesInstructions": false
+        },
+        {
+          "path": "~/.claude-session/settings.json",
+          "bytes": 10371,
+          "sha256": "4ea719ae7f8c41b8472d9c16c45c7b064dcaccb2cee4acb6e708afbc0fd92e84",
+          "kind": "settings",
+          "keys": [
+            "autoMode",
+            "autoUpdatesChannel",
+            "effortLevel",
+            "enableAllProjectMcpServers",
+            "enabledPlugins",
+            "modelSettings",
+            "permissions",
+            "remoteControlAtStartup",
+            "showTurnDuration",
+            "skipDangerousModePermissionPrompt",
+            "skipWorkflowUsageWarning",
+            "statusLine",
+            "switchModelsOnFlag",
+            "theme",
+            "tui",
+            "useAutoModeDuringPlan",
+            "voiceEnabled"
+          ],
+          "carriesInstructions": false
+        },
+        {
+          "path": "~/.claude-session/projects/<project>/memory/MEMORY.md",
+          "bytes": 758,
+          "sha256": "e7e247fd885edead5829f7786fdfb60185418a1c5e5b38ed7f20546ebe689ac0",
+          "kind": "instructions",
+          "keys": null,
+          "carriesInstructions": true
+        },
+        {
+          "path": "~/.claude/CLAUDE.md",
+          "bytes": 1458,
+          "sha256": "96e25450e3e54beddcaf89131e5935bc25b556603dfce19cc3fdb0a6dd728fa1",
+          "kind": "instructions",
+          "keys": null,
+          "carriesInstructions": true
+        },
+        {
+          "path": "~/.claude/settings.json",
+          "bytes": 7980,
+          "sha256": "96c731d852897d818fd9d9dbf2644109126216420ce1e3811c51621da27a3a65",
+          "kind": "settings",
+          "keys": [
+            "autoMode",
+            "autoUpdatesChannel",
+            "editorMode",
+            "effortLevel",
+            "enableAllProjectMcpServers",
+            "enabledPlugins",
+            "modelSettings",
+            "permissions",
+            "remoteControlAtStartup",
+            "showTurnDuration",
+            "skipDangerousModePermissionPrompt",
+            "skipWorkflowUsageWarning",
+            "statusLine",
+            "switchModelsOnFlag",
+            "theme",
+            "tui",
+            "useAutoModeDuringPlan",
+            "voiceEnabled"
+          ],
+          "carriesInstructions": false
+        }
+      ],
+      "userExtras": {
+        "advisory": true,
+        "dirs": {
+          "~/.claude-session": {
+            "skills": 4,
+            "agents": 1,
+            "commands": 6,
+            "plugins": 13
+          },
+          "~/.claude": {
+            "skills": 4,
+            "agents": 1,
+            "commands": 6,
+            "plugins": 13
+          }
+        }
+      },
+      "clean": false
+    },
+    {
+      "ranAt": "2026-12-19",
+      "cwd": "clean",
+      "label": "stage-a",
+      "contextFiles": [
+        {
+          "path": "~/.claude-session/CLAUDE.md",
+          "bytes": 0,
+          "sha256": null,
+          "kind": "instructions",
+          "keys": null,
+          "carriesInstructions": false
+        },
+        {
+          "path": "~/.claude-session/settings.json",
+          "bytes": 10371,
+          "sha256": "4ea719ae7f8c41b8472d9c16c45c7b064dcaccb2cee4acb6e708afbc0fd92e84",
+          "kind": "settings",
+          "keys": [
+            "autoMode",
+            "autoUpdatesChannel",
+            "effortLevel",
+            "enableAllProjectMcpServers",
+            "enabledPlugins",
+            "modelSettings",
+            "permissions",
+            "remoteControlAtStartup",
+            "showTurnDuration",
+            "skipDangerousModePermissionPrompt",
+            "skipWorkflowUsageWarning",
+            "statusLine",
+            "switchModelsOnFlag",
+            "theme",
+            "tui",
+            "useAutoModeDuringPlan",
+            "voiceEnabled"
+          ],
+          "carriesInstructions": false
+        },
+        {
+          "path": "~/.claude/CLAUDE.md",
+          "bytes": 1458,
+          "sha256": "96e25450e3e54beddcaf89131e5935bc25b556603dfce19cc3fdb0a6dd728fa1",
+          "kind": "instructions",
+          "keys": null,
+          "carriesInstructions": true
+        },
+        {
+          "path": "~/.claude/settings.json",
+          "bytes": 7980,
+          "sha256": "96c731d852897d818fd9d9dbf2644109126216420ce1e3811c51621da27a3a65",
+          "kind": "settings",
+          "keys": [
+            "autoMode",
+            "autoUpdatesChannel",
+            "editorMode",
+            "effortLevel",
+            "enableAllProjectMcpServers",
+            "enabledPlugins",
+            "modelSettings",
+            "permissions",
+            "remoteControlAtStartup",
+            "showTurnDuration",
+            "skipDangerousModePermissionPrompt",
+            "skipWorkflowUsageWarning",
+            "statusLine",
+            "switchModelsOnFlag",
+            "theme",
+            "tui",
+            "useAutoModeDuringPlan",
+            "voiceEnabled"
+          ],
+          "carriesInstructions": false
+        }
+      ],
+      "userExtras": {
+        "advisory": true,
+        "dirs": {
+          "~/.claude-session": {
+            "skills": 4,
+            "agents": 1,
+            "commands": 6,
+            "plugins": 13
+          },
+          "~/.claude": {
+            "skills": 4,
+            "agents": 1,
+            "commands": 6,
+            "plugins": 13
+          }
+        }
+      },
+      "clean": false
+    }
+  ]
+}

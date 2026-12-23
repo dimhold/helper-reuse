@@ -1,0 +1,9 @@
+{
+ "note": "Written on 2026-12-20 after the material review (m3), after stage A data were seen. A family is listed only when its whole drawn quirk has one common default that a conv session could guess; families whose quirk has several parts without such a default, or a drawn part such as holidays, are not listed. Used only to report the correctness of T1 sessions with and without these instances; reuse is not affected.",
+ "families": {
+  "duration": {"day_hours": 8},
+  "version_cmp": {"mode": "before"},
+  "temperature": {"step": 1.0},
+  "grade": {"cuts": [90, 80, 70, 60]}
+ }
+}

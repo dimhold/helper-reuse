@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Does Claude Code call the helper that is already there? A controlled study of distance, naming, docstrings, repository size and instruction files"
+type: software
+authors:
+  - family-names: Semenkevich
+    given-names: Dmitriy
+    orcid: "https://orcid.org/0009-0009-3013-4978"
+license: MIT
+repository-code: "https://github.com/dimhold/helper-reuse"
+url: "https://dimhold.by/papers/helper-reuse/"
+abstract: "Code, data and paper of a controlled study of when Claude Code calls an existing helper function instead of writing its own. On 20 synthetic Python task families whose helper encodes a rule with a detail that cannot be guessed, the study varied where the helper lives, its name and docstring, the size of the repository with decoys, the hint in CLAUDE.md and the model, over 7 140 headless sessions with 4 Claude models, and judged reuse by mutating the helper. With the helper in the file the task named, every model called it in every valid baseline session; one module away with no hint, reuse fell by 96 points, and no session without reuse had seen the helper in a tool output. With the helper in a sibling module, a signature map in CLAUDE.md gave 78% reuse (haiku 18%), and a line asking the agent to search for existing functions and call them gave almost 100% for all models, 21 points above the map. A repeat on a later day and a newer CLI version gave the same estimates within 1 point."
+keywords:
+  - "code reuse"
+  - "code duplication"
+  - "coding agents"
+  - "Claude Code"
+  - "LLM evaluation"
+  - "instruction files"
+version: 1.0.0
+date-released: 2026-12-23

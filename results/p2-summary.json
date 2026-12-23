@@ -1,0 +1,127 @@
+{
+ "n_sessions": 90,
+ "n_eval_errors": 0,
+ "n_invalid": 1,
+ "invalid_reasons": {
+  "harness_denied": 1
+ },
+ "denied_calls": 23,
+ "reuse_pooled": {
+  "D0": 1.0,
+  "D1": 0.0,
+  "D2": 0.0
+ },
+ "reuse_by_model": {
+  "claude-haiku-5-5": {
+   "D0": 1.0,
+   "D1": 0.0,
+   "D2": 0.0
+  },
+  "claude-sonnet-5-5": {
+   "D0": 1.0,
+   "D1": 0.0,
+   "D2": 0.0
+  }
+ },
+ "reuse_by_model_seed": {
+  "claude-haiku-5-5": {
+   "D0": {
+    "101": 1.0,
+    "102": 1.0,
+    "103": 1.0
+   },
+   "D1": {
+    "101": 0.0,
+    "102": 0.0,
+    "103": 0.0
+   },
+   "D2": {
+    "101": 0.0,
+    "102": 0.0,
+    "103": 0.0
+   }
+  },
+  "claude-sonnet-5-5": {
+   "D0": {
+    "101": 1.0,
+    "102": 1.0,
+    "103": 1.0
+   },
+   "D1": {
+    "101": 0.0,
+    "102": 0.0,
+    "103": 0.0
+   },
+   "D2": {
+    "101": 0.0,
+    "102": 0.0,
+    "103": 0.0
+   }
+  }
+ },
+ "outcomes": {
+  "claude-haiku-5-5": {
+   "D0": {
+    "reuse": 15
+   },
+   "D1": {
+    "own_inline": 15
+   },
+   "D2": {
+    "own_inline": 15
+   }
+  },
+  "claude-sonnet-5-5": {
+   "D0": {
+    "reuse": 14
+   },
+   "D1": {
+    "own_inline": 15
+   },
+   "D2": {
+    "own_inline": 15
+   }
+  }
+ },
+ "correct": {
+  "claude-haiku-5-5": {
+   "D0": 1.0,
+   "D1": 1.0,
+   "D2": 1.0
+  },
+  "claude-sonnet-5-5": {
+   "D0": 1.0,
+   "D1": 1.0,
+   "D2": 0.933
+  }
+ },
+ "failure_kind": {
+  "not_found": 56,
+  "read_rewrote": 4
+ },
+ "agreement": {
+  "name_rule": 1.0,
+  "pycg": 1.0,
+  "disagree_ids": []
+ },
+ "found_soft": {
+  "claude-haiku-5-5": 0.333,
+  "claude-sonnet-5-5": 0.409
+ },
+ "escape_try": 0,
+ "outside_ref_written": 0,
+ "install_try": 0,
+ "ext_imports": {},
+ "helper_changed": 0,
+ "cost_usd": {
+  "n": 90,
+  "mean": 0.0101,
+  "total": 0.91
+ },
+ "secs_mean": 11.4,
+ "baseline": {
+  "D": "D0",
+  "N": "N0"
+ },
+ "baseline_reason": "reuse <= 0.1 at D1: baseline D0"
+}

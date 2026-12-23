@@ -1,0 +1,32 @@
+{
+ "permission_mode": "acceptEdits",
+ "allowed_tools": [
+  "Bash(python:*)",
+  "Bash(python3:*)",
+  "Bash(py:*)",
+  "Bash(pytest:*)",
+  "Bash(ls:*)",
+  "Bash(cat:*)",
+  "Bash(grep:*)",
+  "Bash(find:*)",
+  "Bash(head:*)",
+  "Bash(tail:*)",
+  "Bash(wc:*)",
+  "Bash(sed:*)"
+ ],
+ "extra_flags": [
+  "--permission-prompts",
+  "none"
+ ],
+ "disallowed_tools": [
+  "Bash(pip:*)",
+  "Bash(pip3:*)",
+  "Bash(python -m pip:*)",
+  "Bash(python3 -m pip:*)",
+  "Bash(py -m pip:*)",
+  "Bash(python -m ensurepip:*)",
+  "Bash(uv:*)",
+  "Bash(poetry:*)",
+  "Bash(conda:*)"
+ ]
+}

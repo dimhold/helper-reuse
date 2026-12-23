@@ -1,0 +1,118 @@
+{
+"rows": 3400,
+"not_applicable": 45,
+"not_applicable_by_plant": {
+"copy_reordered": 45
+},
+"checked": 3355,
+"failed": 0,
+"call_plants": 2500,
+"mutation_or_recorder_reuse": 2500,
+"name_rule_recall": {
+"direct": [
+500,
+500
+],
+"alias": [
+500,
+500
+],
+"wrapper": [
+500,
+500
+],
+"partial": [
+500,
+500
+],
+"value": [
+500,
+500
+]
+},
+"pycg_recall": {
+"direct": [
+500,
+500
+],
+"alias": [
+500,
+500
+],
+"wrapper": [
+500,
+500
+],
+"partial": [
+0,
+500
+],
+"value": [
+500,
+500
+]
+},
+"non_call_plants": 855,
+"false_reuse": 0,
+"name_rule_false": {
+"copy_alt": [
+0,
+100
+],
+"copy_exact": [
+0,
+100
+],
+"copy_renamed": [
+0,
+100
+],
+"copy_reordered": [
+0,
+55
+],
+"copy_samename": [
+0,
+100
+],
+"empty": [
+0,
+100
+],
+"near": [
+0,
+100
+],
+"stale": [
+100,
+100
+],
+"stale_samename": [
+100,
+100
+]
+},
+"pycg_false": 0,
+"copies_own_function": {
+"copy_alt": [
+100,
+100
+],
+"copy_exact": [
+100,
+100
+],
+"copy_renamed": [
+100,
+100
+],
+"copy_reordered": [
+55,
+55
+],
+"copy_samename": [
+100,
+100
+]
+}
+}

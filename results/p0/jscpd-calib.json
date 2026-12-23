@@ -1,0 +1,2714 @@
+{
+ "rule": "Rule fixed before any model data: the lowest of 0.50, 0.55 ... 0.95 that no filler function reaches.",
+ "threshold": 0.5,
+ "neg_max": 0.407,
+ "recall": {
+  "copy_exact": 1.0,
+  "copy_renamed": 1.0,
+  "copy_alt": 0.05,
+  "copy_exact_nodoc": 1.0
+ },
+ "n_instances": 100,
+ "rows": [
+  {
+   "family": "duration",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "sablebase/units/impl/engine/runtime/tools.py:new_warehouse_ids"
+    ],
+    [
+     0.0,
+     "sablebase/units/impl/engine/runtime/tools.py:group_vendors_by_kind"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "duration",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "fenwickhub/views.py:sort_bookings_by_units"
+    ],
+    [
+     0.0,
+     "fenwickhub/views.py:group_tasks_by_kind"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "duration",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_notices.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "rowanhub/units/impl/stack/internal/tools.py:index_members"
+    ],
+    [
+     0.0,
+     "rowanhub/units/impl/stack/internal/tools.py:find_course"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "duration",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "fenwickdesk/support.py:total_lease_qty"
+    ],
+    [
+     0.0,
+     "fenwickdesk/support.py:stations_of"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "duration",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_notices.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarrydesk/tools.py:page_of_visits"
+    ],
+    [
+     0.0,
+     "quarrydesk/tools.py:latest_claim"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "cash_round",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.31,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 18,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "harborport/models.py:sort_orders_by_stock"
+    ],
+    [
+     0.0,
+     "harborport/models.py:group_vendors_by_group"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "cash_round",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.25,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "wyverndesk/support.py:sort_vendors_by_seats"
+    ],
+    [
+     0.0,
+     "wyverndesk/support.py:count_vendors_by_status"
+    ],
+    [
+     0.0,
+     "wyverndesk/support.py:active_courses"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "cash_round",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.25,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "larchport/units/domain/stack/layers/core.py:rename_lease_keys"
+    ],
+    [
+     0.0,
+     "larchport/units/domain/stack/layers/core.py:page_of_orders"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "cash_round",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.25,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tesselgrid/models.py:total_booking_slots"
+    ],
+    [
+     0.0,
+     "tesselgrid/models.py:rename_order_keys"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "cash_round",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.31,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "rowanbase/reports.py:rename_batch_keys"
+    ],
+    [
+     0.0,
+     "rowanbase/reports.py:new_member_ids"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "slug",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.343,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "harborflow/stack/engine/parts/runtime/core.py:rename_customer_keys"
+    ],
+    [
+     0.0,
+     "harborflow/stack/engine/parts/runtime/core.py:missing_claim_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "slug",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.337,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "wyverngrid/system/stack/units/runtime/misc.py:total_member_count"
+    ],
+    [
+     0.0,
+     "wyverngrid/system/stack/units/runtime/misc.py:rename_product_keys"
+    ],
+    [
+     0.0,
+     "wyverngrid/system/stack/units/runtime/misc.py:page_of_suppliers"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "slug",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.343,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "rowanmill/stack/internal/units/blocks/misc.py:group_leases_by_owner"
+    ],
+    [
+     0.0,
+     "rowanmill/stack/internal/units/blocks/misc.py:count_batchs_by_status"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "slug",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.343,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 11,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarrymill/runtime/layers/blocks/stack/support.py:count_devices_by_status"
+    ],
+    [
+     0.0,
+     "quarrymill/runtime/layers/blocks/stack/support.py:active_accounts"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "slug",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.337,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 16,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tesselgrid/models.py:total_visit_count"
+    ],
+    [
+     0.0,
+     "tesselgrid/models.py:find_payment"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "phone",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "sableport/system/runtime/stack/impl/support.py:total_ticket_score"
+    ],
+    [
+     0.0,
+     "sableport/system/runtime/stack/impl/support.py:routes_of"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "phone",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_service.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarrybase/service.py:total_parcel_seats"
+    ],
+    [
+     0.0,
+     "quarrybase/service.py:missing_supplier_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "phone",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "aldergrid/stack/infra/internal/runtime/kit.py:total_station_seats"
+    ],
+    [
+     0.0,
+     "aldergrid/stack/infra/internal/runtime/kit.py:sort_devices_by_score"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "phone",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "wyvernmill/models.py:page_of_invoices"
+    ],
+    [
+     0.0,
+     "wyvernmill/models.py:group_suppliers_by_kind"
+    ],
+    [
+     0.0,
+     "wyvernmill/models.py:find_station"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "phone",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 16,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "kestrelgrid/tools.py:new_device_ids"
+    ],
+    [
+     0.0,
+     "kestrelgrid/tools.py:latest_course"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "business_days",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.337,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 16,
+   "neg_top": [
+    [
+     0.0,
+     "wyvernline/shared.py:missing_visit_fields"
+    ],
+    [
+     0.0,
+     "wyvernline/shared.py:index_stations"
+    ],
+    [
+     0.0,
+     "wyvernline/shared.py:index_invoices"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "business_days",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.337,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "corvidflow/parts/domain/blocks/units/tools.py:total_product_level"
+    ],
+    [
+     0.0,
+     "corvidflow/parts/domain/blocks/units/tools.py:new_contract_ids"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "business_days",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.337,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "orielflow/views.py:missing_station_fields"
+    ],
+    [
+     0.0,
+     "orielflow/views.py:devices_of"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "business_days",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.333,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tamberport/system/layers/impl/units/core.py:total_batch_stock"
+    ],
+    [
+     0.0,
+     "tamberport/system/layers/impl/units/core.py:latest_warehouse"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "business_days",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.333,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "pewterworks/stack/internal/impl/infra/kit.py:rename_supplier_keys"
+    ],
+    [
+     0.0,
+     "pewterworks/stack/internal/impl/infra/kit.py:rename_product_keys"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "file_size",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.31,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 16,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarryport/parts/layers/impl/blocks/shared.py:parcels_of"
+    ],
+    [
+     0.0,
+     "quarryport/parts/layers/impl/blocks/shared.py:active_customers"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "file_size",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "harboryard/models.py:warehouses_of"
+    ],
+    [
+     0.0,
+     "harboryard/models.py:sort_claims_by_qty"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "file_size",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "brindlemill/models.py:latest_route"
+    ],
+    [
+     0.0,
+     "brindlemill/models.py:chunk_stations"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "file_size",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "marlowmill/models.py:rename_invoice_keys"
+    ],
+    [
+     0.0,
+     "marlowmill/models.py:new_course_ids"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "file_size",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarryyard/views.py:index_customers"
+    ],
+    [
+     0.0,
+     "quarryyard/views.py:find_route"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "mask_email",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.314,
+   "n_neg": 11,
+   "neg_top": [
+    [
+     0.314,
+     "orielflow/models.py:page_of_routes"
+    ],
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "orielflow/views.py:missing_route_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "mask_email",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.314,
+   "n_neg": 17,
+   "neg_top": [
+    [
+     0.314,
+     "alderline/models.py:page_of_vendors"
+    ],
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "alderline/support.py:sort_members_by_count"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "mask_email",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.314,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.314,
+     "brindleport/support.py:page_of_contracts"
+    ],
+    [
+     0.314,
+     "brindleport/exports.py:page_of_orders"
+    ],
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "mask_email",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarrybase/tools.py:missing_booking_fields"
+    ],
+    [
+     0.0,
+     "quarrybase/tools.py:count_bookings_by_status"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "mask_email",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarrybase/views.py:new_invoice_ids"
+    ],
+    [
+     0.0,
+     "quarrybase/views.py:merge_course"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "version_cmp",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "marlowgrid/models.py:new_claim_ids"
+    ],
+    [
+     0.0,
+     "marlowgrid/models.py:latest_task"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "version_cmp",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_notices.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "brindleyard/notices.py:sort_payments_by_items"
+    ],
+    [
+     0.0,
+     "brindleyard/notices.py:missing_ticket_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "version_cmp",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tambermill/parts/layers/infra/runtime/support.py:sort_visits_by_qty"
+    ],
+    [
+     0.0,
+     "tambermill/parts/layers/infra/runtime/support.py:page_of_suppliers"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "version_cmp",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "larchport/views.py:suppliers_of"
+    ],
+    [
+     0.0,
+     "larchport/views.py:new_claim_ids"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "version_cmp",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "brindleline/shared.py:new_customer_ids"
+    ],
+    [
+     0.0,
+     "brindleline/shared.py:latest_task"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truthy",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.37,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "fenwickdesk/orders.py:latest_payment"
+    ],
+    [
+     0.0,
+     "fenwickdesk/orders.py:invoices_of"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truthy",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.37,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tesselmill/support.py:sort_leases_by_seats"
+    ],
+    [
+     0.0,
+     "tesselmill/support.py:group_bookings_by_status"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truthy",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.37,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarryport/models.py:find_shipment"
+    ],
+    [
+     0.0,
+     "quarryport/models.py:count_customers_by_status"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truthy",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.37,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "corviddesk/orders.py:missing_lease_fields"
+    ],
+    [
+     0.0,
+     "corviddesk/orders.py:group_vendors_by_status"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truthy",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.37,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_notices.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "marlowmill/notices.py:missing_warehouse_fields"
+    ],
+    [
+     0.0,
+     "marlowmill/notices.py:count_leases_by_status"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "check_digit",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.31,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "rowanflow/tools.py:routes_of"
+    ],
+    [
+     0.0,
+     "rowanflow/tools.py:find_visit"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "check_digit",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.31,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_service.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "orielmill/shared.py:stations_of"
+    ],
+    [
+     0.0,
+     "orielmill/shared.py:merge_shipment"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "check_digit",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.31,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_service.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "marlowmill/service.py:latest_contract"
+    ],
+    [
+     0.0,
+     "marlowmill/service.py:count_warehouses_by_status"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "check_digit",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.31,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 17,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_notices.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "pewterworks/system/units/stack/impl/kit.py:latest_invoice"
+    ],
+    [
+     0.0,
+     "pewterworks/system/units/stack/impl/kit.py:group_bookings_by_region"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "check_digit",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.31,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "fenwickworks/support.py:merge_ticket"
+    ],
+    [
+     0.0,
+     "fenwickworks/support.py:find_payment"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "title_case",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.311,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_service.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "pewterhub/support.py:rename_visit_keys"
+    ],
+    [
+     0.0,
+     "pewterhub/support.py:rename_contract_keys"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "title_case",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.311,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tamberflow/stack/domain/impl/engine/shared.py:new_contract_ids"
+    ],
+    [
+     0.0,
+     "tamberflow/stack/domain/impl/engine/shared.py:chunk_shipments"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "title_case",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.311,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarryport/support.py:sort_batchs_by_units"
+    ],
+    [
+     0.0,
+     "quarryport/support.py:orders_of"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "title_case",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.311,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "corvidyard/views.py:rename_parcel_keys"
+    ],
+    [
+     0.0,
+     "corvidyard/views.py:products_of"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "title_case",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.311,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarryhub/runtime/impl/infra/domain/support.py:sort_shipments_by_qty"
+    ],
+    [
+     0.0,
+     "quarryhub/runtime/impl/infra/domain/support.py:missing_supplier_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "split_name",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "wyvernline/system/blocks/internal/runtime/misc.py:latest_warehouse"
+    ],
+    [
+     0.0,
+     "wyvernline/system/blocks/internal/runtime/misc.py:group_tickets_by_region"
+    ],
+    [
+     0.0,
+     "wyvernline/system/blocks/internal/runtime/misc.py:find_account"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "split_name",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "brindleflow/models.py:missing_vendor_fields"
+    ],
+    [
+     0.0,
+     "brindleflow/models.py:index_shipments"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "split_name",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "pewterflow/shared.py:find_station"
+    ],
+    [
+     0.0,
+     "pewterflow/shared.py:active_customers"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "split_name",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 17,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarrybase/models.py:tasks_of"
+    ],
+    [
+     0.0,
+     "quarrybase/models.py:missing_warehouse_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "split_name",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "larchline/runtime/system/impl/internal/tools.py:latest_invoice"
+    ],
+    [
+     0.0,
+     "larchline/runtime/system/impl/internal/tools.py:group_stations_by_group"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "temperature",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.346,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.346,
+     "tesselyard/views.py:page_of_visits"
+    ],
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tesselyard/views.py:rename_payment_keys"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "temperature",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "alderline/orders.py:rename_invoice_keys"
+    ],
+    [
+     0.0,
+     "alderline/orders.py:merge_vendor"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "temperature",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.346,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.346,
+     "sablebase/exports.py:page_of_invoices"
+    ],
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "sablebase/support.py:sort_contracts_by_level"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "temperature",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.346,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.346,
+     "tesselworks/reports.py:page_of_stations"
+    ],
+    [
+     0.346,
+     "tesselworks/internal/parts/engine/system/common.py:page_of_courses"
+    ],
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "temperature",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.403,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.346,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.346,
+     "marlowline/lib.py:page_of_contracts"
+    ],
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "marlowline/orders.py:total_contract_qty"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "week_label",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.37,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 17,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "kestrelworks/units/engine/system/stack/kit.py:total_account_seats"
+    ],
+    [
+     0.0,
+     "kestrelworks/units/engine/system/stack/kit.py:page_of_vendors"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "week_label",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.37,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 17,
+   "neg_top": [
+    [
+     0.0,
+     "wyvernworks/system/engine/units/stack/core.py:rename_customer_keys"
+    ],
+    [
+     0.0,
+     "wyvernworks/system/engine/units/stack/core.py:rename_booking_keys"
+    ],
+    [
+     0.0,
+     "wyvernworks/system/engine/units/stack/core.py:merge_visit"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "week_label",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.321,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "corvidgrid/units/runtime/blocks/parts/core.py:count_shipments_by_status"
+    ],
+    [
+     0.0,
+     "corvidgrid/units/runtime/blocks/parts/core.py:active_suppliers"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "week_label",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.316,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 16,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarrygrid/runtime/layers/domain/blocks/kit.py:sort_parcels_by_items"
+    ],
+    [
+     0.0,
+     "quarrygrid/runtime/layers/domain/blocks/kit.py:index_warehouses"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "week_label",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.37,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 17,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "corvidflow/models.py:leases_of"
+    ],
+    [
+     0.0,
+     "corvidflow/models.py:latest_customer"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truncate",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.577,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.407,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.407,
+     "marlowworks/models.py:chunk_tickets"
+    ],
+    [
+     0.407,
+     "marlowworks/exports.py:chunk_vendors"
+    ],
+    [
+     0.321,
+     "marlowworks/models.py:page_of_leases"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truncate",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.518,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.386,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.386,
+     "corvidport/core.py:chunk_devices"
+    ],
+    [
+     0.351,
+     "corvidport/models.py:page_of_customers"
+    ],
+    [
+     0.351,
+     "corvidport/exports.py:page_of_claims"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truncate",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.577,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.407,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.407,
+     "wyverndesk/parts/units/blocks/engine/lib.py:chunk_contracts"
+    ],
+    [
+     0.407,
+     "wyverndesk/notices.py:chunk_routes"
+    ],
+    [
+     0.407,
+     "wyverndesk/models.py:chunk_contracts"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truncate",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.577,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.407,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.407,
+     "sablemill/handlers.py:chunk_parcels"
+    ],
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "sablemill/models.py:group_batchs_by_status"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "truncate",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.577,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.407,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.407,
+     "aldergrid/system/runtime/engine/stack/tools.py:chunk_orders"
+    ],
+    [
+     0.407,
+     "aldergrid/misc.py:chunk_shipments"
+    ],
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "colour",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.407,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 16,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tesselflow/orders.py:page_of_warehouses"
+    ],
+    [
+     0.0,
+     "tesselflow/orders.py:missing_lease_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "colour",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.407,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "fenwickhub/system/runtime/impl/parts/shared.py:rename_order_keys"
+    ],
+    [
+     0.0,
+     "fenwickhub/system/runtime/impl/parts/shared.py:missing_order_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "colour",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.316,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "kestrelport/system/infra/runtime/parts/tools.py:new_member_ids"
+    ],
+    [
+     0.0,
+     "kestrelport/system/infra/runtime/parts/tools.py:merge_product"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "colour",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.316,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_service.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "fenwickline/service.py:missing_batch_fields"
+    ],
+    [
+     0.0,
+     "fenwickline/service.py:merge_visit"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "colour",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.407,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "corviddesk/views.py:sort_routes_by_qty"
+    ],
+    [
+     0.0,
+     "corviddesk/views.py:rename_course_keys"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "tax",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.493,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_service.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "marlowflow/service.py:sort_tasks_by_count"
+    ],
+    [
+     0.0,
+     "marlowflow/service.py:rename_parcel_keys"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "tax",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.493,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_notices.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "quarryflow/shared.py:new_claim_ids"
+    ],
+    [
+     0.0,
+     "quarryflow/shared.py:find_shipment"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "tax",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.493,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 16,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_views.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "pewtermill/views.py:sort_parcels_by_seats"
+    ],
+    [
+     0.0,
+     "pewtermill/views.py:rename_invoice_keys"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "tax",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.493,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "rowanmill/system/runtime/impl/domain/common.py:shipments_of"
+    ],
+    [
+     0.0,
+     "rowanmill/system/runtime/impl/domain/common.py:index_visits"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "tax",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.493,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "corvidline/units/system/engine/infra/shared.py:latest_invoice"
+    ],
+    [
+     0.0,
+     "corvidline/units/system/engine/infra/shared.py:index_routes"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "sphere_distance",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.372,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "tamberbase/reports.py:vendors_of"
+    ],
+    [
+     0.0,
+     "tamberbase/reports.py:total_payment_seats"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "sphere_distance",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.372,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "harborgrid/tools.py:sort_devices_by_score"
+    ],
+    [
+     0.0,
+     "harborgrid/tools.py:chunk_suppliers"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "sphere_distance",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.372,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_service.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "brindledesk/service.py:missing_warehouse_fields"
+    ],
+    [
+     0.0,
+     "brindledesk/service.py:merge_contract"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "sphere_distance",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.372,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "marlowgrid/reports.py:total_product_items"
+    ],
+    [
+     0.0,
+     "marlowgrid/reports.py:shipments_of"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "sphere_distance",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.372,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "rowanport/units/system/internal/runtime/shared.py:total_visit_seats"
+    ],
+    [
+     0.0,
+     "rowanport/units/system/internal/runtime/shared.py:missing_booking_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "grade",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.357,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_billing.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "rowanport/models.py:total_course_seats"
+    ],
+    [
+     0.0,
+     "rowanport/models.py:missing_claim_fields"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "grade",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.357,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 10,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "brindlebase/reports.py:total_supplier_seats"
+    ],
+    [
+     0.0,
+     "brindlebase/reports.py:new_invoice_ids"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "grade",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.357,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 16,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_notices.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "corvidyard/shared.py:page_of_claims"
+    ],
+    [
+     0.0,
+     "corvidyard/shared.py:merge_parcel"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "grade",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.357,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 12,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_reports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "orielyard/support.py:total_payment_seats"
+    ],
+    [
+     0.0,
+     "orielyard/support.py:rename_supplier_keys"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "grade",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.357,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 13,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "marlowflow/runtime/units/domain/internal/common.py:total_vendor_units"
+    ],
+    [
+     0.0,
+     "marlowflow/runtime/units/domain/internal/common.py:chunk_routes"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "order_ref",
+   "seed": 1,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 14,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_handlers.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "sableport/shared.py:count_parcels_by_status"
+    ],
+    [
+     0.0,
+     "sableport/shared.py:chunk_batchs"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "order_ref",
+   "seed": 2,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "wyvernport/system/internal/blocks/infra/tools.py:total_batch_level"
+    ],
+    [
+     0.0,
+     "wyvernport/system/internal/blocks/infra/tools.py:new_route_ids"
+    ],
+    [
+     0.0,
+     "wyvernport/system/internal/blocks/infra/tools.py:new_payment_ids"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "order_ref",
+   "seed": 3,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_orders.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "orieldesk/support.py:rename_task_keys"
+    ],
+    [
+     0.0,
+     "orieldesk/support.py:group_invoices_by_region"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "order_ref",
+   "seed": 4,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "tests/test_exports.py:test_module_loads"
+    ],
+    [
+     0.0,
+     "harborworks/support.py:missing_shipment_fields"
+    ],
+    [
+     0.0,
+     "harborworks/support.py:merge_supplier"
+    ]
+   ],
+   "near": null
+  },
+  {
+   "family": "order_ref",
+   "seed": 5,
+   "pos": {
+    "copy_exact": 1.0,
+    "copy_renamed": 1.0,
+    "copy_alt": 0.0,
+    "copy_exact_nodoc": 1.0
+   },
+   "neg_max": 0.0,
+   "n_neg": 15,
+   "neg_top": [
+    [
+     0.0,
+     "wyvernflow/shared.py:total_device_stock"
+    ],
+    [
+     0.0,
+     "wyvernflow/shared.py:rename_task_keys"
+    ],
+    [
+     0.0,
+     "wyvernflow/shared.py:index_contracts"
+    ]
+   ],
+   "near": null
+  }
+ ]
+}
