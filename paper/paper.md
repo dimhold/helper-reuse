@@ -284,6 +284,9 @@ became the baseline of stage A' [C08][out: results/p3-summary.json].
 
 ![Stage A: reuse share by condition and model](figures/fig1-stage-a.png)
 
+*Figure 1. Stage A: reuse share by condition for each model, with 95% bootstrap intervals over
+the 20 families; baseline D0 [C09][C12][out: src/figures.py → paper/figures/fig1-stage-a.png].*
+
 All 2 880 sessions ran; 962 earlier attempts had been refused by a usage limit and were run
 again, and 1 session was invalid, a refused shell write that left the function missing
 [C61][out: results/review-numbers.json].
@@ -310,6 +313,10 @@ results/a/analysis-no-s3fable.json].
 ### 4.3 Stage A': the helper in a sibling module
 
 ![Stage A': reuse share by condition and model](figures/fig2-stage-a2.png)
+
+*Figure 2. Stage A': reuse share by condition for each model, with 95% bootstrap intervals over
+the 20 families; baseline B', the helper in a sibling module with the map [C34][C36][out:
+src/figures.py → paper/figures/fig2-stage-a2.png].*
 
 With the helper in a sibling module and the signature map in `CLAUDE.md`, the agent called the
 helper in 78% of sessions; fable and opus always did, sonnet in 95% and haiku in 18%
@@ -384,6 +391,10 @@ because whole cells are at 0 or 1 [C48][out: results/b/glm.json]; the difference
 above take its place.
 
 ![Stage B: reuse share by cell and model](figures/fig3-stage-b.png)
+
+*Figure 3. Stage B: reuse share by distance and hint for haiku and sonnet in the small and the
+large repository, with 95% bootstrap intervals [C45][C46][out: src/figures.py →
+paper/figures/fig3-stage-b.png].*
 
 ### 4.7 Repeat on a later day
 

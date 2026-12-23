@@ -7,12 +7,15 @@ status: closed
 lang: en
 access: public
 public_repo: https://github.com/dimhold/helper-reuse
+doi: https://doi.org/10.5281/zenodo.25581531
 started: 2026-12-19
 closed: 2026-12-23
 published: 2026-12-23
 ---
 
 # Does a coding agent call the helper that is already there?
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25581531.svg)](https://doi.org/10.5281/zenodo.25581531)
 
 ## Answer
 
@@ -222,3 +225,5 @@ RepoReuse function, Apache-2.0 (`src/vendor/LICENSE-RepoReuse`). No data from ot
 - 2026-12-19 to 12-22: stage A; pilot P3; stages A' and B.
 - 2026-12-23: the repeat; science review in 2 rounds (`reviews/02-science.md`), style review and a
   test with a fresh reader; findings written, the topic closed and the repository made public.
+- 2026-12-24: release v1.0.0 archived on Zenodo, concept DOI 10.5281/zenodo.25581531; the repository is also queued
+  for Software Heritage.
